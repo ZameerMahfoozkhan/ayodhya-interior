@@ -39,7 +39,7 @@ export function renderBaseLayout(page, assets) {
   <meta name="twitter:description" content="${description}">
   <meta name="twitter:image" content="${image}">
   <meta name="theme-color" content="#26221c">
-  <link rel="icon" type="image/svg+xml" href="${assets.icon}">
+  <link rel="icon" type="image/png" sizes="96x96" href="${assets.icon}">
   <link rel="manifest" href="/site.webmanifest">
   ${currentPath === "/" ? `<link rel="preload" as="image" type="image/avif" media="(max-width: 560px)" href="${site.mobileHero}" fetchpriority="high">
   <link rel="preload" as="image" media="(min-width: 561px)" href="${page.image}" fetchpriority="high">` :

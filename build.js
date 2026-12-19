@@ -38,7 +38,7 @@ function version(file) {
   const hash = createHash("sha256").update(fs.readFileSync(path.join(publicDir, file))).digest("hex").slice(0, 10);
   return `${file}?v=${hash}`;
 }
-const assets = { css: version("/css/main.css"), js: version("/js/main.js"), icon: version("/favicon.svg") };
+const assets = { css: version("/css/main.css"), js: version("/js/main.js"), icon: "/favicon.png" };
 
 function page(currentPath, name, title, description, content, options = {}) {
   const breadcrumbs = currentPath === "/" || options.noindex ? [] :
@@ -107,6 +107,9 @@ ${routes.map(({ name, currentPath }) => `- [${name}](${site.siteUrl}${currentPat
 write("site.webmanifest", JSON.stringify({
   name: site.brandName, short_name: site.brandShortName, start_url: "/", display: "standalone",
   background_color: "#faf8f3", theme_color: "#26221c",
-  icons: [{ src: assets.icon, sizes: "any", type: "image/svg+xml" }]
+  icons: [
+    { src: assets.icon, sizes: "96x96", type: "image/png" },
+    { src: "/favicon.svg", sizes: "any", type: "image/svg+xml" }
+  ]
 }, null, 2));
 console.log(`Built ${routes.length} pages and a custom 404 for ${site.siteUrl}`);
