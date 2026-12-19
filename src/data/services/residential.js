@@ -1,120 +1,106 @@
-/**
- * Residential Services Data for Ayodhya
- * Services:
- * 1. home-interiors-ayodhya (Complete Home Interiors)
- * 2. modular-kitchen-ayodhya (Modular Kitchens)
- * 3. custom-furniture-ayodhya (Custom Furniture & Wardrobes)
- * 4. tv-unit-design-ayodhya (TV Units & Feature Walls)
- * 5. false-ceiling-ayodhya (False Ceilings)
- * 6. flooring-ayodhya (Flooring Solutions)
- */
-
 export const residentialServices = [
   {
     slug: "home-interiors-ayodhya",
     category: "residential",
     title: "Complete Home Interiors",
-    shortDesc: "End-to-end residential interior execution covering living spaces, modular kitchens, wardrobes, false ceilings, and finishes.",
-    h1: "Home Interior Solutions in Ayodhya",
-    metaTitle: "Complete Home Interior Design & Execution in Ayodhya | Turnkey Solutions",
-    metaDescription: "Comprehensive home interior planning and execution in Ayodhya. Modular kitchens, custom wardrobes, ceilings, and paneling tailored to your floor plan.",
-    heroBadge: "Turnkey Residential Interiors • Ayodhya",
+    shortDesc: "One plan for your kitchen, bedrooms, living room and the finishes that connect them.",
+    h1: "Complete home interiors in Ayodhya",
+    metaTitle: "Complete Home Interiors in Ayodhya | 2BHK, 3BHK & Houses",
+    metaDescription: "Plan interiors for a flat or house in Ayodhya. Get a room-by-room estimate for kitchen cabinets, wardrobes, TV units, ceilings, flooring and fitting.",
+    heroBadge: "Home interiors",
     heroImage: "/images/services/home-interiors.webp",
-    whatsappPrompt: "Hello, I found your website and would like to enquire about complete home interior solutions in Ayodhya. Please guide me regarding planning, site measurements, and an estimate.",
-    intro: "Transforming an empty flat, independent house, or newly built villa in Ayodhya into a functional, beautiful living space requires thoughtful spatial planning and disciplined coordination. Rather than hiring separate painters, carpenters, ceiling contractors, and panel installers whose work frequently clashes, our complete home interior service provides a cohesive, single-point execution model. We tailor every layout to the lifestyle, storage needs, and aesthetic preferences of your family, ensuring that materials, ergonomics, lighting, and joinery harmonize seamlessly.",
+    whatsappPrompt: "Hello, I’d like a room-by-room estimate for my home interiors in Ayodhya. Can we start with my floor plan?",
+    intro: "Moving into a new flat in Ayodhya or renovating a family house in Faizabad? Share your floor plan and the rooms you need ready first. We’ll help you decide what to fit now and what can wait.",
     types: [
       {
-        name: "Full-Home Turnkey Interiors",
-        description: "Comprehensive end-to-end execution covering civil modifications, modular woodwork, false ceilings, electrical rewiring, flooring, wall finishes, and custom cabinetry for newly constructed homes."
+        name: "Whole-home fit-out",
+        description: "Coordinate cabinets, ceilings, lighting and flooring before placing furniture orders."
       },
       {
-        name: "Living & Dining Room Transformations",
-        description: "Open-concept and partitioned living room arrangements featuring bespoke TV consoles, fluted feature walls, acoustic ceiling layouts, dining storage credenzas, and decorative lighting coordination."
+        name: "Living and dining areas",
+        description: "Place the sofa, television, crockery unit and dining chairs on a plan to see where people can walk through."
       },
       {
-        name: "Master & Guest Bedroom Packages",
-        description: "Restful bedroom spaces configured with floor-to-ceiling wardrobes (hinged or sliding), upholstered headboards, integrated bedside tables, and vanity or dresser storage units."
+        name: "Bedroom storage",
+        description: "Plan wardrobes around bed positions, dressing space and easy access to seasonal storage."
       },
       {
-        name: "Kitchen & Utility Area Modernization",
-        description: "Ergonomic modular kitchen layouts synchronized with utility cabinetry, chimney ducting, water purifier provisions, and hardwearing countertop surfaces."
+        name: "Kitchen and utility",
+        description: "Match base units, shelves and appliance openings to the way you cook and wash up."
       }
     ],
     materials: [
       {
-        name: "Core Carcass Substrates",
-        description: "Boiling Water Resistant (BWR) and Boiling Water Proof (BWP) marine-grade plywood (IS 710 certified) for wet zones like kitchens and bathrooms; Commercial HDHMR (High-Density High-Moisture Resistance) boards for dry wardrobes and TV units."
+        name: "Cabinet boards",
+        description: "Specify the board and finish separately for the sink cabinet, dry wardrobes and open shelves."
       },
       {
-        name: "Surface Laminates & Acrylics",
-        description: "1mm premium matte, anti-fingerprint suede, and textured woodgrain laminates for long-term scratch resistance; 1.5mm to 2mm high-gloss acrylic sheets for modern light-reflecting kitchen shutters."
+        name: "Shutters",
+        description: "View laminate, acrylic and glazed options in the light of the room where they will go."
       },
       {
-        name: "Hardware & Functional Fittings",
-        description: "Soft-close concealed hinges, telescopic and tandem drawer channels, lift-up hydraulic flap stays, and sturdy architectural edge handles from verified manufacturers."
+        name: "Fittings",
+        description: "Compare hinges, drawer runners and pull-outs by how often each unit opens and what it holds."
       }
     ],
     applications: [
-      "New 2BHK, 3BHK, and 4BHK apartments in emerging residential developments of Ayodhya and Faizabad.",
-      "Independent multi-storey kothis, bungalows, and ancestral homes undergoing comprehensive floor renovations.",
-      "Builder floors and duplex residences requiring coordinated ceiling, paneling, and storage joinery.",
-      "Retirement homes and weekend properties requiring low-maintenance, moisture-resilient materials."
+      "New 2BHK and 3BHK flats",
+      "Independent houses and duplexes",
+      "Renovations while the family stays on site"
     ],
     prosCons: {
       pros: [
-        "Single-source accountability eliminates finger-pointing between multiple independent tradesmen.",
-        "Systematic 3D space visualization and precise material estimation prevent on-site budget shocks.",
-        "Engineered modular joinery delivers millimetre-accurate finishes far superior to manual hand-sawing.",
-        "Optimized storage maximization tailored specifically to your family's daily household possessions."
+        "A single room list makes missing items easier to spot.",
+        "A shared finish schedule helps match wood tones across rooms.",
+        "Planning all trades together helps locate sockets before cabinets cover the walls."
       ],
       cons: [
-        "Turnkey planning requires adequate initial lead time for site measurements and layout sign-offs.",
-        "Factory-finished modular components require level plastered walls and cured masonry before final assembly."
+        "Several trades need access in sequence.",
+        "Late changes to appliance or bed sizes may mean remaking fitted pieces."
       ]
     },
     selectionFactors: [
-      "Overall timeline: Establish whether you need immediate occupancy or have a 4 to 8 week execution window.",
-      "Moisture and seepage audit: Identify damp exterior walls or plumbing shafts before installing expensive woodwork.",
-      "Long-term family needs: Plan modular wardrobes and study storage with adaptable shelving for growing children.",
-      "Ventilation and natural light: Choose lighter surface finishes for compact rooms to expand perceived space."
+      "List furniture you will reuse, including dimensions.",
+      "Choose a target move-in date and essential rooms.",
+      "Mark storage for suitcases, bedding, daily utensils and shoes.",
+      "Agree who handles dismantling, painting and repairs."
     ],
-    siteAssessment: "Our team assesses floor level tolerances, vertical wall plumbness, ceiling slab deflection, electrical conduit entry points, and existing plumbing runs. In Ayodhya's climate, measuring masonry moisture content before fixing wooden battens or HDHMR boards is crucial to prevent warping.",
+    siteAssessment: "At the property we check usable wall lengths, ceiling levels, door swings, plumbing and power points. For an older house, flag past leaks and any repairs still in progress before we plan fitted furniture.",
     process: [
-      { step: "1. Detailed Requirement Gathering", detail: "We discuss your family size, storage expectations, lifestyle priorities, and preliminary budget parameters." },
-      { step: "2. Comprehensive Site Measurement", detail: "Laser-assisted measurement of wall lengths, ceiling heights, door clearances, and service points." },
-      { step: "3. Layout Planning & Material Selection", detail: "Reviewing 2D/3D layouts, carcass specifications, shutter finishes, hardware options, and quotation breakdown." },
-      { step: "4. Modular Production & Site Preparation", detail: "Precision cutting, edge-banding, and finishing while civil, electrical, and false ceiling groundwork progresses on site." },
-      { step: "5. Installation & Finishing Handover", detail: "Assembly of modular carcasses, alignment of shutters, hardware tuning, lighting connection, and final walkthrough." }
+      { step: "1. Set priorities", detail: "Agree the rooms, budget range and work that can wait." },
+      { step: "2. Measure", detail: "Compare the plan with the finished walls and floor." },
+      { step: "3. Review layouts", detail: "Check furniture positions, finishes and a room-wise estimate." },
+      { step: "4. Coordinate installation", detail: "Schedule site preparation, ceiling work, flooring and furniture in the agreed order." },
+      { step: "5. Walk through", detail: "Open each unit and list any adjustments room by room." }
     ],
     costFactors: [
-      "Total carpet area and scope of civil work (tiling, plumbing alterations, wall dismantling).",
-      "Choice of carcass substrate (Commercial MR plywood vs. IS 710 BWP Marine ply vs. HDHMR).",
-      "Shutter finish selection (Standard 0.8mm laminate vs. 1mm textured vs. high-gloss acrylic vs. PU lacquer).",
-      "Hardware tier (standard soft-close fittings vs. branded soft-close tandem drawer systems and magic corners)."
+      "Quantity and depth of cabinets in each room.",
+      "Board grade, shutter finish and choice of fittings.",
+      "Area of floor, ceiling and feature wall finishes.",
+      "Removal, site repairs and changes to services."
     ],
     commonMistakes: [
-      "Commencing interior woodwork on freshly plastered walls before the masonry has thoroughly cured and dried.",
-      "Ignoring ceiling fan and light fixture clearance when planning tall wardrobe swing shutters.",
-      "Using non-waterproof particle boards or standard commercial MDF in areas prone to dampness or water spills.",
-      "Failing to finalize electrical switchboard positions before false ceiling framing and modular cabinetry installation."
+      "Comparing whole-home quotes by carpet area alone.",
+      "Buying a large sofa without measuring the stair or lift.",
+      "Leaving electrical points until after wall panelling."
     ],
-    maintenance: "Clean laminate and acrylic surfaces with a soft, lint-free microfiber cloth moistened with dilute mild detergent. Never use abrasive scrubbers, harsh chemical bleaches, or dripping wet mops near base cabinetry. Lubricate hinge pivots once a year to preserve smooth soft-close damping.",
+    maintenance: "Keep a list of finish codes and hardware models for replacements. Report leaks near fitted units promptly and follow the cleaning directions for each surface.",
     faqs: [
       {
-        question: "Can I do my home interior in phases if my budget is split?",
-        answer: "Yes. Many Ayodhya homeowners prioritize critical core functional spaces first—namely the modular kitchen and master bedroom storage—while scheduling living room TV paneling, guest rooms, and decorative finishes for a second phase. We help plan the master electrical and ceiling layout so later phases integrate seamlessly."
+        question: "How much do 2BHK interiors cost in Ayodhya?",
+        answer: "A kitchen and two basic wardrobes are a different scope from a fitted home with ceilings, flooring and display units. Send your plan and a list of essentials for an itemised comparison."
       },
       {
-        question: "What is the difference between on-site carpenter work and modular execution?",
-        answer: "On-site carpentry relies on manual sawing, manual edge-gluing, and hand-applied laminate pressing, which produces noise, dust, uneven edges, and prolonged timelines. Modular execution utilizes machine-pressed boards and high-temperature PVC edge-banding, ensuring waterproof seams, uniform finishes, and rapid on-site assembly with minimal disruption."
+        question: "Can I do the work in phases?",
+        answer: "Yes. Agree the future room layouts first so the initial electrical points and floor transitions suit both stages."
       },
       {
-        question: "How long does a complete 3BHK interior project take in Ayodhya?",
-        answer: "A standard 3BHK turnkey interior project typically takes between 35 to 60 working days depending on the structural scope, false ceiling detailing, and paint work. Having your floor plan and finish choices approved early prevents mid-project delays."
+        question: "What affects the handover date?",
+        answer: "Site readiness, approval of drawings, material availability and other trades all affect timing. Share your move-in date before agreeing the scope."
       },
       {
-        question: "How do you protect bottom kitchen and wardrobe units from floor moisture?",
-        answer: "We mount base cabinets on heavy-duty water-resistant PVC/ABS adjustable legs concealed behind a removable or sealed skirting plinth. This elevates wood substrates above any accidental floor washing water or floor tile dampness."
+        question: "Can I keep my existing dining set and beds?",
+        answer: "Yes. Send their dimensions and photos so we can include space for pulling chairs out and opening storage."
       }
     ],
     relatedSlugs: [
@@ -122,114 +108,112 @@ export const residentialServices = [
       "custom-furniture-ayodhya",
       "tv-unit-design-ayodhya",
       "false-ceiling-ayodhya",
-      "flooring-ayodhya"
+      "flooring-ayodhya",
+      "wpc-wall-panels-ayodhya"
     ]
   },
   {
     slug: "modular-kitchen-ayodhya",
     category: "residential",
     title: "Modular Kitchens",
-    shortDesc: "Ergonomic, modern modular kitchen design and installation with waterproof marine-ply carcasses, acrylic/laminate shutters, and smart storage.",
-    h1: "Modular Kitchen Design and Installation in Ayodhya",
-    metaTitle: "Modular Kitchen Design & Installation in Ayodhya | Custom Kitchen Cabinets",
-    metaDescription: "Custom modular kitchens in Ayodhya. BWP marine-ply cabinets, acrylic & matte shutters, tandem drawers, corner units, and stainless steel organizers.",
-    heroBadge: "Bespoke Kitchen Engineering • Ayodhya",
+    shortDesc: "Cabinets, drawers and worktops planned around your appliances and cooking routine.",
+    h1: "Modular kitchens in Ayodhya",
+    metaTitle: "Modular Kitchen Design & Installation in Ayodhya",
+    metaDescription: "Plan a modular kitchen in Ayodhya. Compare L-shaped, parallel and U-shaped layouts, cabinet finishes and pull-outs. Send room sizes for a fitting estimate.",
+    heroBadge: "Home interiors",
     heroImage: "/images/services/modular-kitchen.webp",
-    whatsappPrompt: "Hello, I found your website and would like to enquire about modular kitchen design and installation in Ayodhya. Please provide details on layout options, materials, and pricing.",
-    intro: "The kitchen is the functional heart of an Indian home, where vigorous cooking, turmeric, steam, oil sputtering, and frequent washing demand resilient construction. A successful modular kitchen must balance smart storage ergonomics with uncompromising resistance to water, heat, and pests. In Ayodhya, we engineer custom modular kitchens tailored to regional cooking styles, ensuring your spice jars, heavy pressure cookers, kadhais, and daily utensils have designated, smooth-sliding storage spaces.",
+    whatsappPrompt: "Hello, I’m planning a modular kitchen in Ayodhya. What measurements and appliance details should I send for a quote?",
+    intro: "Where do you put a hot pan when the sink is full? That small detail can change the layout. Show us your current counter, water points and appliances so we can plan prep space and storage around them.",
     types: [
       {
-        name: "L-Shaped Modular Kitchens",
-        description: "The most popular layout for Indian apartments and medium-sized homes, utilizing two adjoining walls to preserve an open central floor space while creating a natural working triangle between sink, hob, and refrigerator."
+        name: "L-shaped kitchen",
+        description: "Two adjoining walls leave the opposite side open for a table or passage."
       },
       {
-        name: "Parallel / Galley Kitchens",
-        description: "An exceptionally efficient layout for long, narrow spaces, separating wet preparation (sink and dishwasher) on one counter from dry cooking (hob and microwave) on the opposite counter."
+        name: "Parallel kitchen",
+        description: "Separate preparation and washing across two runs. Check the aisle with drawers and the fridge open."
       },
       {
-        name: "U-Shaped Kitchen Layouts",
-        description: "Ideal for large family homes in Ayodhya with spacious floor plans, offering continuous perimeter countertop workspace and massive under-counter storage capacity."
+        name: "U-shaped kitchen",
+        description: "Three sides offer more worktop, with two corners that need accessible storage."
       },
       {
-        name: "Straight & Island Kitchen Configurations",
-        description: "Straight line configurations for compact open layouts, or expansive open-plan villas incorporating a central prep and breakfast island with integrated electrical points."
+        name: "Straight or island layout",
+        description: "Use a single wall for a compact flat. Consider an island only after marking the walking space around it."
       }
     ],
     materials: [
       {
-        name: "BWP Grade Plywood Carcasses",
-        description: "IS 710 certified Boiling Water Proof 100% hardwood marine plywood treated with anti-termite and borer solutions. Essential for sink and under-counter wet areas to prevent core delamination."
+        name: "Cabinet body",
+        description: "Ask which plywood or moisture-resistant board is specified under the sink and how exposed edges will be finished."
       },
       {
-        name: "Shutter Finishes (Acrylic vs. Laminate)",
-        description: "2mm scratch-resistant acrylic sheets with high-gloss mirror reflections; anti-scratch antibacterial matte laminates; and durable PVC foil membranes for routed shaker profiles."
+        name: "Shutters",
+        description: "Compare matte laminate with reflective acrylic using a full-size sample near the window."
       },
       {
-        name: "Drawer Hardware & Corner Storage",
-        description: "Heavy-duty double-wall metal tandem boxes rated for 35kg to 50kg dynamic loads, corner carousel pull-outs (LeMans / Magic Corner), pantry tall units, and soft-close cutlery organizers."
+        name: "Drawer fittings",
+        description: "Match the runner and basket to the items stored, from spice packets to large steel utensils."
       }
     ],
     applications: [
-      "Modern apartment kitchens in Ayodhya requiring optimized storage within compact footprints.",
-      "Complete remodeling of older traditional concrete-slab (kaddapa/granite) kitchens in family homes.",
-      "Bespoke luxury kitchens for newly built independent bungalows and farmhouses.",
-      "Secondary pantry and utility kitchens in multi-generational joint family residences."
+      "New flats in Ayodhya",
+      "Kitchens with existing granite counters",
+      "Open kitchens with separate utility rooms"
     ],
     prosCons: {
       pros: [
-        "Unrivaled storage efficiency: deep pull-out drawers replace awkward, hard-to-reach bottom shelves.",
-        "Precision factory edge-banding seals board cores completely against steam, oil, and cockroach entry.",
-        "Modular components can be unmounted and serviced individually without damaging neighboring units.",
-        "Hygienic, easy-to-wipe surfaces prevent yellow grease staining."
+        "Drawers can bring heavy utensils within reach.",
+        "A tall unit can group groceries away from the worktop.",
+        "An appliance plan leaves room for plugs and service access."
       ],
       cons: [
-        "Requires precise civil plumbing and electrical positioning before counter installation.",
-        "Initial investment is higher than basic open brick-and-mortar masonry shelves."
+        "Corner units and lift-up doors can add to the quote.",
+        "Existing granite supports may limit drawer positions."
       ]
     },
     selectionFactors: [
-      "The Golden Work Triangle: Distance between the sink, cooking hob, and refrigerator should be unimpeded.",
-      "Exhaust & Chimney Ducting: Plan direct, short-run exterior ducting to keep oil and heavy cooking smoke out.",
-      "Granite vs. Quartz Countertop: Ensure your under-counter base cabinetry is structurally engineered to support heavy stone weights.",
-      "Daily Utensil Weight: Calculate requirements for heavy brassware, cast iron, and grain containers to select appropriate drawer channel load ratings."
+      "Measure appliances including projecting handles.",
+      "List the pots and containers you need every day.",
+      "Confirm the sink, purifier and chimney locations.",
+      "Choose the counter and backsplash alongside the shutters."
     ],
-    siteAssessment: "We inspect water inlet and wastewater drainage slopes, gas pipeline routing, chimney exhaust hole dimensions (typically 6-inch diameter), wall tile plumb, and base floor gradients to avoid pooling water behind kickboards.",
+    siteAssessment: "We check wall lengths, sill height, counter supports, water and drain positions, sockets and the available duct route. Tell us if you plan to replace your fridge or hob before we measure.",
     process: [
-      { step: "1. Site Measurement & Cooking Habits Audit", detail: "Assessing existing plumbing, electrical sockets, ventilation, and family storage requirements." },
-      { step: "2. 3D Modular Layout Design", detail: "Developing 3D cabinetry views optimizing drawer sizes, bottle pull-outs, corner solutions, and overhead storage." },
-      { step: "3. Material & Finish Finalization", detail: "Selecting carcass plywood, laminate/acrylic shutters, handles, and internal basket accessories." },
-      { step: "4. Precision Factory Production", detail: "Computerized cutting and edge-banding of carcasses and shutters to prevent moisture ingress." },
-      { step: "5. On-Site Assembly & Appliance Integration", detail: "Levelling base cabinets on adjustable legs, installing drawers, mounting wall cabinets, and coordinating chimney and sink drop-ins." }
+      { step: "1. Map the routine", detail: "Decide where to store, wash, prepare and cook." },
+      { step: "2. Check dimensions", detail: "Confirm openings and service points at the property." },
+      { step: "3. Choose modules", detail: "Review the drawer plan, corners, bins and overhead shelves." },
+      { step: "4. Fit and coordinate", detail: "Arrange cabinet installation with the counter, plumbing and appliance teams." },
+      { step: "5. Test the layout", detail: "Open the shutters, drawers and fridge together and check for conflicts." }
     ],
     costFactors: [
-      "Total running feet of base, wall, and loft cabinetry.",
-      "Carcass material choice (BWP 710 marine ply vs. moisture-resistant HDHMR).",
-      "Shutter finish (Standard matte laminate vs. high-gloss seamless acrylic vs. glass-profile shutters).",
-      "Quantity and tier of specialized pull-out hardware, tandem boxes, and tall pantry units."
+      "Length of base, wall and loft units priced separately.",
+      "Board, edge treatment and shutter finish.",
+      "Number of drawers, trays, pantry units and corner fittings.",
+      "Counter, backsplash, dismantling and service changes if included."
     ],
     commonMistakes: [
-      "Using commercial MDF or particle board under the kitchen sink where water leaks inevitably cause swelling.",
-      "Placing the cooking hob directly beneath an open window where wind extinguishes the flame and scatters grease.",
-      "Failing to install sufficient 16A electrical sockets for microwaves, mixers, dishwashers, and water purifiers.",
-      "Ignoring modular skirting sealing, allowing food crumbs and mop water to wash under cabinets."
+      "Comparing rates per running foot without the cabinet depth.",
+      "Blocking the valve or purifier behind a drawer.",
+      "Forgetting space to remove the chimney filter."
     ],
-    maintenance: "Wipe down cabinet fronts daily with a damp microfiber cloth to prevent dried oil buildup. Avoid caustic oven sprays or scouring powders on acrylic shutters. Clean drawer channel tracks every 6 months using a vacuum brush attachment to remove loose flour or spice dust.",
+    maintenance: "Wipe water from cut edges and the sink cabinet. Check around plumbing for drips and follow the appliance maker’s cleaning schedule for filters.",
     faqs: [
       {
-        question: "Can modular cabinets be fitted below an existing granite slab in Ayodhya?",
-        answer: "Yes. In homes where a pre-cast granite slab is already fixed on brick pillars, we can design custom under-counter modular carcasses and drawer units that fit snugly into the existing alcoves. However, a fully freestanding modular setup offers far greater flexibility."
+        question: "Can you fit cabinets under my existing granite slab?",
+        answer: "Often, if the supports and openings suit the proposed units. Send a photo with the lower doors open and note which parts you want to keep."
       },
       {
-        question: "Why is BWP Marine Plywood recommended for Indian kitchens?",
-        answer: "BWP (Boiling Water Proof) plywood uses synthetic phenol formaldehyde resin adhesives that can endure prolonged boiling water immersion without delaminating. Given the high humidity, regular wet mopping, and steam of Indian kitchens, BWP ensures decades of structural integrity."
+        question: "What should a modular kitchen quote include?",
+        answer: "Look for separate base, overhead and loft measurements, board and shutter details, a fittings list and installation. Confirm who supplies the counter, appliances and sink."
       },
       {
-        question: "What is the best chimney suction capacity for typical cooking in Ayodhya?",
-        answer: "For typical Indian cooking involving deep frying and rich spices, we recommend a chimney with a minimum suction capacity of 1200 to 1400 m³/hr and baffle or filterless auto-clean technology with short exterior ducting."
+        question: "How can I keep the budget down?",
+        answer: "Start with drawers where you cook and shelves for occasional items. Price tall pull-outs and corner accessories separately before choosing them."
       },
       {
-        question: "Do you install modular kitchen accessories like cutlery trays and pull-outs?",
-        answer: "Yes, our quotations cover complete modular baskets, cutlery organizers, bottle pull-outs, tandem drawers, under-sink waste bins, and corner swing trays tailored to your preferred brand specifications."
+        question: "Do I need appliance model numbers?",
+        answer: "Approximate sizes help at the first discussion. Final models and installation requirements are useful before the cabinets are made."
       }
     ],
     relatedSlugs: [
@@ -244,107 +228,104 @@ export const residentialServices = [
     slug: "custom-furniture-ayodhya",
     category: "residential",
     title: "Custom Furniture",
-    shortDesc: "Bespoke residential furniture including sliding/hinged wardrobes, king/queen storage beds, pooja units, and study tables.",
-    h1: "Custom Furniture and Wardrobe Making in Ayodhya",
-    metaTitle: "Custom Furniture & Wardrobes in Ayodhya | Bespoke Bedroom & Living Units",
-    metaDescription: "Custom made-to-measure furniture in Ayodhya. Built-in sliding wardrobes, hydraulic storage beds, pooja mandirs, and study consoles built to exact dimensions.",
-    heroBadge: "Made-to-Measure Joinery • Ayodhya",
+    shortDesc: "Made-to-measure wardrobes, beds, pooja units, desks and shelving.",
+    h1: "Custom furniture and wardrobes in Ayodhya",
+    metaTitle: "Custom Furniture & Wardrobes in Ayodhya",
+    metaDescription: "Order fitted wardrobes, storage beds, study desks and pooja units in Ayodhya. Compare hinged and sliding doors and request a made-to-measure estimate.",
+    heroBadge: "Home interiors",
     heroImage: "/images/services/custom-furniture.webp",
-    whatsappPrompt: "Hello, I found your website and would like to enquire about custom furniture and wardrobe making in Ayodhya. Please guide me regarding designs, materials, and quotations.",
-    intro: "Mass-produced retail furniture purchased online or from retail showrooms often fails in real Indian homes—either leaving awkward dust-gathering gaps against walls or wasting precious ceiling height. Our custom furniture service provides made-to-measure joinery manufactured precisely to your room's exact architectural dimensions. From full-height wardrobes with customized internal storage to hydraulic storage beds, pooja mandirs, and compact work desks, we build long-lasting pieces that maximize every inch of floor space.",
+    whatsappPrompt: "Hello, I need custom furniture in Ayodhya. Can we discuss the storage layout, finish and fitted price?",
+    intro: "A wardrobe should open even when the bedside table is in place. Send a picture of the room and a rough list of what you want to store. We’ll plan the inside of each unit before choosing the finish.",
     types: [
       {
-        name: "Floor-to-Ceiling Built-In Wardrobes",
-        description: "Hinged and smooth-glide sliding wardrobes reaching the full ceiling height with integrated top lofts for seasonal storage, specialized saree/suit hanging bays, and inner locking drawers."
+        name: "Fitted wardrobes",
+        description: "Choose hanging sections, adjustable shelves, drawer stacks and a loft for less-used bedding."
       },
       {
-        name: "Hydraulic Storage Beds & Headboards",
-        description: "Sturdy king and queen size bed frames engineered with reinforced ply framing, heavy-duty gas-lift hydraulic mechanisms for effortless under-bed storage, and designer cushioned headboards."
+        name: "Storage beds",
+        description: "Compare pull-out drawers with a lifting base, allowing space for side tables and access."
       },
       {
-        name: "Custom Pooja Mandirs & Units",
-        description: "Serene sacred units detailed with CNC-cut jaali screens, brass accents, bell inserts, pull-out bhog trays, and dedicated drawers for incense and prayer essentials."
+        name: "Pooja and display units",
+        description: "Plan shelf heights, drawers and a backdrop around the pieces you want to display."
       },
       {
-        name: "Ergonomic Study Desks & Bookcases",
-        description: "Custom study and work-from-home consoles featuring cable pass-through grommets, smooth keyboard pull-outs, document filing drawers, and floating wall-mounted bookshelf cubes."
+        name: "Study and entry furniture",
+        description: "Size a desk around a monitor, or fit shoe storage into a shallow entrance recess."
       }
     ],
     materials: [
       {
-        name: "Calibrated Engineered Core Boards",
-        description: "Uniform thickness calibrated plywood and high-density moisture-resistant (HDHMR) core boards that guarantee dead-flat shutter alignment without bowing or warpage."
+        name: "Boards",
+        description: "Compare plywood and engineered boards for cabinet bodies, shutters and long shelves."
       },
       {
-        name: "Decorative Finishes",
-        description: "Zero-scratch matte laminates, fluted wooden louvers, tinted mirror inserts, clear fluted glass aluminum profile shutters, and warm natural veneer finishes with PU coatings."
+        name: "Finishes",
+        description: "Consider a woodgrain laminate, a plain matte surface or a framed mirror insert."
       },
       {
-        name: "Wardrobe & Bed Hardware",
-        description: "Heavy-duty top-hung sliding wardrobe track systems with anti-jump dampers, soft-close Euro-hinges, concealed drawer runners, and 120kg-rated gas pistons for beds."
+        name: "Moving parts",
+        description: "Review sliding tracks, concealed hinges, drawer runners and lift hardware as separate items."
       }
     ],
     applications: [
-      "Master, kids, and guest bedrooms requiring optimized storage tailored to specific ceiling heights.",
-      "Dedicated pooja rooms or niche corners requiring traditional or contemporary mandir installations.",
-      "Home offices and study spaces needing integrated desks and book libraries.",
-      "Foyers and entryways requiring concealed shoe racks, bench seating, and console tables."
+      "Bedrooms with limited door clearance",
+      "Underused alcoves and passages",
+      "Home studies and shared children’s rooms"
     ],
     prosCons: {
       pros: [
-        "100% custom interior compartments tailored to your wardrobe items (sarees, suits, luggage, jewelry).",
-        "Built flush with walls to eliminate dust traps and wasted perimeter space.",
-        "Significantly heavier construction and stronger screw holding capacity than flimsy flat-pack particle board retail furniture.",
-        "Unified design language matching your room's wall colors and false ceiling."
+        "Shelves can fit specific suitcases, files or books.",
+        "Custom depths help use awkward corners.",
+        "Furniture can share a finish across several rooms."
       ],
       cons: [
-        "Built-in pieces are fixed to the room architecture and cannot be easily relocated like freestanding lightweight furniture.",
-        "Requires on-site measurement and fabrication lead time compared to off-the-shelf retail items."
+        "Built-in units are harder to move to a different house.",
+        "Sliding doors expose only part of a wardrobe at once."
       ]
     },
     selectionFactors: [
-      "Door Clearance: For tight bedrooms, sliding wardrobe doors eliminate swing clearance conflicts with bedside tables.",
-      "Loft Storage Access: Plan separate upper loft shutters so everyday clothing doors remain lightweight and easy to open.",
-      "Internal Lighting: Consider auto-sensor LED strip lights that illuminate shelves when wardrobe doors open.",
-      "Substrate Grade: Ensure bed bottom boxes are constructed using moisture-treated plywood to resist ground dampness."
+      "Measure the tallest hanging garment.",
+      "Decide which items need drawers or locks.",
+      "Check where a chair pulls out or a bed drawer opens.",
+      "Leave access to sockets, switches and inspection panels."
     ],
-    siteAssessment: "We verify floor level evenness, corner angles (checking for out-of-square 90-degree corners), wall electrical outlet locations, and ensure that furniture dimensions do not obstruct door swings or window openings.",
+    siteAssessment: "We measure each recess at several points and check the ceiling, skirting, nearby doors and floor level. For a fitted bed or desk, we also check the route from the entrance into the room.",
     process: [
-      { step: "1. Dimensional & Storage Audit", detail: "Measuring wall dimensions and reviewing clothing, bedding, and storage inventory." },
-      { step: "2. Internal Compartment CAD Drafting", detail: "Designing internal configurations (shelves, hanging rods, pull-out baskets, secret safe drawers)." },
-      { step: "3. Shutter Styling & Material Finalization", detail: "Choosing laminate, acrylic, glass profile, or fluted panel accents for the exterior doors." },
-      { step: "4. Precision Carcass Fabrication", detail: "Factory cutting and edge-banding of modular panels to exact millimeter specifications." },
-      { step: "5. On-Site Assembly & Fitting", detail: "Leveling carcasses, securing to wall anchors, mounting sliding tracks or hinges, and fine-tuning alignments." }
+      { step: "1. Inventory", detail: "List what the unit must hold." },
+      { step: "2. Draw the interior", detail: "Place shelves, hanging rods and drawers." },
+      { step: "3. Choose doors", detail: "Check opening clearance and agree finishes and hardware." },
+      { step: "4. Make and assemble", detail: "Prepare the panels and fit them to the measured opening." },
+      { step: "5. Check movement", detail: "Test drawers and shutters, then review shelf positions." }
     ],
     costFactors: [
-      "Total square footage of the furniture elevation and internal shelving depth.",
-      "Type of shutter movement (Hinged doors vs. premium top-hung soft-close sliding systems).",
-      "Exterior finish choice (0.8mm standard laminate vs. 1mm anti-fingerprint matte vs. glass profile aluminum shutters).",
-      "Internal hardware complexity (hydraulic lift mechanisms, pull-down wardrobe lifts, tie/belt racks)."
+      "Width, height, depth and internal divisions.",
+      "Shutter system, mirror inserts and finish.",
+      "Drawer count, locks, lift fittings and accessories.",
+      "Site access and removal of old furniture."
     ],
     commonMistakes: [
-      "Making wardrobe shutters wider than 24 inches on standard hinges, leading to door sagging and misalignment over time.",
-      "Failing to account for mattress thickness when designing headboard heights and bedside table alignments.",
-      "Using cheap bottom-rolling sliding tracks that derail easily when dust accumulates.",
-      "Omitting internal ventilation holes in large shoe cabinets, causing trapped moisture and odors."
+      "Ordering a wardrobe from front dimensions alone.",
+      "Placing drawers behind a sliding door overlap.",
+      "Forgetting the mattress thickness when choosing a headboard."
     ],
-    maintenance: "Clean surfaces with a dry microfiber cloth or mild cleaner. Vacuum sliding wardrobe lower tracks periodically to remove dust. Ensure bed hydraulic pistons are operated evenly from the center handle rather than pulled from one corner.",
+    maintenance: "Remove dust from tracks and wipe panels with a soft cloth suited to the finish. Arrange adjustment if doors start to rub.",
     faqs: [
       {
-        question: "Is sliding or hinged door better for a bedroom wardrobe in Ayodhya?",
-        answer: "If the space between your bed edge and the wardrobe is less than 3 feet, a sliding wardrobe is significantly better because it eliminates door swing clearance. For larger rooms where multiple people access the wardrobe simultaneously, hinged doors allow opening all sections at once."
+        question: "Which is better for my bedroom, sliding or hinged doors?",
+        answer: "Sliding doors suit a narrow gap beside the bed. Hinged shutters give a wider view of the shelves when there is space to open them."
       },
       {
-        question: "Can you build hydraulic storage into existing wooden beds?",
-        answer: "Retrofitting hydraulic lift systems into existing beds is possible if the wooden bed frame is structurally sound and square. However, constructing a new purpose-built hydraulic bed ensures the structural base plate and lift pistons are engineered safely for the mattress weight."
+        question: "How is a wardrobe estimate calculated?",
+        answer: "Share the front width, height, depth and preferred internal layout. Ask whether lofts, mirrors and drawers are included in the quoted area rate."
       },
       {
-        question: "What wood material do you use for pooja mandirs?",
-        answer: "For pooja units, we typically use high-density moisture-resistant (HDHMR) boards for clean CNC jaali cutting, finished with PU paint, laminate, or natural teak veneer. Inner shelves for lighting diyas are lined with heat-resistant quartz or glass."
+        question: "Can the unit fit beneath an existing loft?",
+        answer: "Yes, subject to measurement. Include the distance from the finished floor to the underside of the loft and a clear front photo."
       },
       {
-        question: "How do you ensure tall wardrobe doors do not warp over time?",
-        answer: "We use calibrated 18mm high-density core boards with balance backing laminates on the inside face. For shutters over 7 feet tall, we install door straightener tension rods on the reverse side to ensure lasting alignment."
+        question: "Can you match other furniture?",
+        answer: "Bring a sample or finish code if available. View a new sample beside the existing piece because older finishes can change colour over time."
       }
     ],
     relatedSlugs: [
@@ -352,114 +333,111 @@ export const residentialServices = [
       "modular-kitchen-ayodhya",
       "tv-unit-design-ayodhya",
       "fluted-panels-louvers-ayodhya",
-      "false-ceiling-ayodhya"
+      "school-interior-ayodhya"
     ]
   },
   {
     slug: "tv-unit-design-ayodhya",
     category: "residential",
     title: "TV Units & Feature Walls",
-    shortDesc: "Architectural TV entertainment units integrating fluted paneling, UV marble slabs, LED cove lighting, and floating consoles.",
-    h1: "TV Unit Design and Feature Wall Installation in Ayodhya",
-    metaTitle: "Modern TV Unit Design & Media Walls in Ayodhya | Custom Living Room Units",
-    metaDescription: "Custom TV unit design and feature wall installation in Ayodhya. Floating media consoles, fluted louvers, UV marble backdrops, and concealed wire management.",
-    heroBadge: "Architectural Media Consoles • Ayodhya",
+    shortDesc: "Floating consoles, display storage and feature walls with accessible wiring.",
+    h1: "TV units and feature walls in Ayodhya",
+    metaTitle: "TV Unit Design & Feature Walls in Ayodhya",
+    metaDescription: "Design a TV unit in Ayodhya with a floating console, display shelves, fluted panels or a marble-effect backdrop. Get a quote for your wall and screen size.",
+    heroBadge: "Home interiors",
     heroImage: "/images/services/tv-units.webp",
-    whatsappPrompt: "Hello, I found your website and would like to enquire about TV unit design and feature wall installation in Ayodhya. Please share design options and an estimate.",
-    intro: "The television feature wall serves as the primary visual focal point of the modern living room. A poorly conceived TV setup leaves unsightly tangled wires, cluttered set-top boxes, and disjointed wall art. Our custom TV unit installations combine architectural backdrop paneling—such as charcoal fluted louvers, acoustic slats, and glossy UV marble sheets—with floating storage consoles and warm LED profile illumination. We engineer built-in wire conduits so your screen appears effortlessly suspended against a striking backdrop.",
+    whatsappPrompt: "Hello, I’m looking for a TV unit in Ayodhya. Can you estimate the console and wall panels separately?",
+    intro: "A slim shelf may be all you need for a wall-mounted screen. For a soundbar, router and game console, the cabinet needs more depth and access. Share the screen size and a photo from the sofa.",
     types: [
       {
-        name: "Floating Minimalist TV Consoles",
-        description: "Wall-mounted storage consoles featuring push-to-open drawers, fluted shutter fronts, and concealed bottom wire channels that keep floor areas completely clear for easy cleaning."
+        name: "Floating console",
+        description: "Leave the floor visible below a shallow row of drawers."
       },
       {
-        name: "Fluted Panel & Marble Accent Backdrops",
-        description: "Layered feature walls combining vertical WPC/charcoal fluted louvers on one side with a book-matched UV marble sheet central panel bordered by ambient LED cove lighting."
+        name: "Panel backdrop",
+        description: "Pair a plain screen area with fluted strips or a marble-effect sheet."
       },
       {
-        name: "Full-Wall Entertainment Display Units",
-        description: "Comprehensive wall joinery integrating open backlit display niches for artifacts and family photos, closed bottom storage, and integrated speaker or soundbar bays."
+        name: "Full-wall storage",
+        description: "Balance closed cupboards with open niches for books and display pieces."
       },
       {
-        name: "Partition TV Units for Living-Dining Spaces",
-        description: "Dual-sided semi-open partition screens that mount a TV on the living room face while providing decorative display shelves or shoe storage toward the foyer or dining space."
+        name: "Room divider",
+        description: "Discuss a two-sided unit where the living and dining areas meet."
       }
     ],
     materials: [
       {
-        name: "Backdrop Paneling Materials",
-        description: "Charcoal fluted louvers, WPC decorative panels, PVC wall slats, and lightweight 3mm UV marble sheets in high-gloss Carrara, Statuario, or Nero Marquina patterns."
+        name: "Backdrop",
+        description: "Test gloss, grain and groove depth against the light reflected from the screen."
       },
       {
-        name: "Console Substrates & Hardware",
-        description: "Moisture-resistant HDHMR boards finished in anti-fingerprint acrylic or matte laminates, heavy-duty concealed wall brackets rated for 80kg loads, and soft-close drop-down flap hinges."
+        name: "Cabinet finish",
+        description: "Choose a laminate or painted finish that works with the room’s other furniture."
       },
       {
-        name: "Integrated Profile Lighting",
-        description: "Aluminum recessed LED profile channels with milky silicone diffusers delivering warm 3000K or neutral 4000K dot-free illumination behind panels."
+        name: "Lighting",
+        description: "Plan a separate control and access to replace light strips or drivers."
       }
     ],
     applications: [
-      "Living room main entertainment feature walls in Ayodhya flats and villas.",
-      "Master bedroom TV consoles designed with compact depths to preserve walking pathways.",
-      "Semi-private partition walls dividing formal living rooms from family dining spaces.",
-      "Commercial waiting lounges, clinic receptions, and executive office cabins."
+      "Apartment living rooms",
+      "Bedroom media walls",
+      "Open living and dining spaces"
     ],
     prosCons: {
       pros: [
-        "100% concealed cable routing hides power cords, HDMI cables, set-top boxes, and internet routers.",
-        "Creates a high-end luxury focal point that dramatically elevates the visual perception of the living room.",
-        "Floating floor clearance facilitates easy automated robotic vacuuming or manual wet mopping.",
-        "Custom designed to match your exact television screen diagonal (from 43-inch to 85-inch screens)."
+        "Closed drawers hide small accessories.",
+        "Service openings make cable changes easier.",
+        "A limited panel area can frame the TV without covering the entire wall."
       ],
       cons: [
-        "Requires pre-planning of electrical sockets and TV bracket wall anchors before panel fixing.",
-        "Direct sunlight from opposing unshaded windows can cause glare on glossy marble backdrops."
+        "Deep units take space from a narrow room.",
+        "Glossy surfaces may reflect windows and lights."
       ]
     },
     selectionFactors: [
-      "Viewing Distance & Ergonomic Height: The TV center should align with eye level when seated on the primary sofa (typically 42 inches from the floor to screen center).",
-      "Screen Diagonal vs. Wall Width: Ensure the backdrop paneling scales harmoniously with your TV size without looking crowded.",
-      "Equipment Ventilation: Ensure consoles housing gaming consoles (PlayStation/Xbox) or amplifiers have adequate rear ventilation slots.",
-      "Socket Configuration: Plan at least 4 to 6 power points inside the console for the TV, set-top box, soundbar, and streaming devices."
+      "List devices and their dimensions.",
+      "Check the view from each seat.",
+      "Note which remotes need a clear path.",
+      "Allow for future cable replacements."
     ],
-    siteAssessment: "We inspect the wall structure (brick masonry vs. hollow block vs. drywall) to ensure wall-mounted TV brackets and floating consoles are anchored safely into solid substrate. We also check electrical supply points for easy cable drop-down.",
+    siteAssessment: "We review the wall, socket positions and daylight from nearby windows. A qualified installer should confirm the support and mounting system for the actual screen and wall before the decorative panels go in.",
     process: [
-      { step: "1. Wall Measurement & TV Size Check", detail: "Recording wall dimensions, TV diagonal, viewing distance, and peripheral audio equipment." },
-      { step: "2. 3D Architectural Mockup", detail: "Rendering panel textures (fluted slats, marble, matte consoles) and lighting positions for client approval." },
-      { step: "3. Electrical & Conduit Channeling", detail: "Installing concealed PVC conduits behind the wall or within panel framing for invisible wire management." },
-      { step: "4. Backdrop Panel Installation", detail: "Mounting WPC/charcoal louvers, UV sheets, and recessed aluminum LED profile channels." },
-      { step: "5. Console Mounting & TV Hookup", detail: "Anchoring the floating console, testing drawer alignment, connecting lighting drivers, and mounting the television." }
+      { step: "1. Confirm the screen", detail: "Record the model and accessories." },
+      { step: "2. Map the wall", detail: "Mark the sofa centre, sockets and existing obstructions." },
+      { step: "3. Review finishes", detail: "Compare backdrop samples and cabinet depths." },
+      { step: "4. Coordinate fitting", detail: "Confirm the mounting, cable routes and lighting before covering the wall." },
+      { step: "5. Check access", detail: "Test doors and confirm that equipment can be removed for service." }
     ],
     costFactors: [
-      "Overall wall width and height (partial accent strip vs. full wall cladding).",
-      "Choice of backdrop material (basic PVC paneling vs. imported charcoal louvers and UV marble sheets).",
-      "Console finish (matte laminate vs. high-gloss acrylic vs. PU painted finish).",
-      "Complexity of concealed LED cove lighting, aluminum profile diffusers, and smart dimmer switches."
+      "Width of the console and number of drawers.",
+      "Area and type of backdrop panels.",
+      "Shelf lighting, trims and switch changes.",
+      "Mounting and cable work included in the scope."
     ],
     commonMistakes: [
-      "Mounting the television too high on the wall (fireplace height), causing severe neck strain during extended watching.",
-      "Failing to install a wide 2-inch concealed PVC pipe inside the wall for HDMI cables with bulky connector heads.",
-      "Leaving insufficient clearance for soundbar placement beneath the television screen.",
-      "Using weak plastic wall plugs to hang heavy 65+ inch screens into soft plaster."
+      "Sizing a niche only for the current television.",
+      "Hiding a socket behind a fixed panel.",
+      "Choosing gloss without checking glare from the sofa."
     ],
-    maintenance: "Dust fluted slats gently with a soft feather duster or dry microfiber cloth. Clean UV marble panels using a damp cloth; never spray glass cleaner or abrasive chemicals directly onto acrylic or lacquered console doors.",
+    maintenance: "Follow the screen maker’s care guidance and clean the cabinet separately. Keep ventilation openings clear and retain a photo of the cable route.",
     faqs: [
       {
-        question: "Can I mount a heavy 65-inch or 75-inch TV on a fluted panel wall?",
-        answer: "Yes, because the heavy steel TV mounting bracket is anchored through the paneling directly into the solid masonry wall behind it using heavy-duty metal anchor bolts, ensuring zero load is carried by the decorative panels."
+        question: "Can I fit a TV on a fluted wall?",
+        answer: "Plan the bracket support with the installer before choosing the flutes. The decorative profile alone does not establish what the wall can carry."
       },
       {
-        question: "How do you hide the wires for the set-top box, gaming console, and soundbar?",
-        answer: "We install a concealed 50mm PVC conduit pipe embedded within the paneling framework running vertically between the TV bracket and the lower storage console. All power cords and HDMI cables slide inside this hidden pipe."
+        question: "Can the wiring stay hidden if I change devices?",
+        answer: "A removable back or accessible cable route can make changes easier. Mention any game consoles, speakers or network devices you expect to add."
       },
       {
-        question: "Can the LED lighting behind the TV panel be operated by a separate switch?",
-        answer: "Yes. The LED drivers can be wired to your room's primary modular switchboard, a separate dedicated switch on the console, or controlled via a wireless remote dimmer."
+        question: "Do I need a full wall panel?",
+        answer: "No. A console and a single accent strip can leave the rest of the wall painted and reduce the panel area."
       },
       {
-        question: "How much space does a floating TV console project from the wall?",
-        answer: "Standard floating consoles project 12 to 15 inches from the wall, providing ample depth for set-top boxes and gaming consoles while leaving plenty of walkway space in the living room."
+        question: "What do you need for an estimate?",
+        answer: "Share your locality, wall width and height, screen size and a reference photo. Note whether you want open shelves, closed storage or both."
       }
     ],
     relatedSlugs: [
@@ -474,107 +452,104 @@ export const residentialServices = [
     slug: "false-ceiling-ayodhya",
     category: "residential",
     title: "False Ceilings",
-    shortDesc: "Designer false ceiling installations utilizing GI framing, Saint-Gobain gypsum boards, PVC panels, and energy-efficient LED cove lighting.",
-    h1: "False Ceiling Design and Installation in Ayodhya",
-    metaTitle: "False Ceiling Contractors in Ayodhya | Gypsum & PVC Ceilings with Cove Lighting",
-    metaDescription: "Professional false ceiling design and installation in Ayodhya. Saint-Gobain gypsum ceilings, moisture-resistant PVC ceilings, cove lighting & acoustic layouts.",
-    heroBadge: "Architectural Ceiling Solutions • Ayodhya",
+    shortDesc: "Gypsum, PVC and grid ceilings with a plan for lights and service access.",
+    h1: "False ceiling design and installation in Ayodhya",
+    metaTitle: "False Ceiling Contractors in Ayodhya | Gypsum & PVC",
+    metaDescription: "Compare gypsum, PVC and grid ceilings in Ayodhya. Plan cove lights, fan positions and access panels, then get a room-wise supply and fitting estimate.",
+    heroBadge: "Home interiors",
     heroImage: "/images/services/false-ceilings.webp",
-    whatsappPrompt: "Hello, I found your website and would like to enquire about false ceiling installation in Ayodhya. Please share details on gypsum/PVC options, lighting designs, and pricing.",
-    intro: "A thoughtfully designed false ceiling does far more than conceal raw concrete slabs and electrical wiring—it dramatically shapes room acoustics, thermal insulation, and the visual mood of your home. In Ayodhya's hot summer climate, an insulated gypsum false ceiling creates a cooling thermal barrier that significantly reduces air conditioning power consumption. We design and install precision-leveled ceiling systems ranging from minimalist perimeter coves with indirect warm lighting to moisture-resistant PVC ceilings for balconies, kitchens, and bathrooms.",
+    whatsappPrompt: "Hello, I’d like a false ceiling estimate in Ayodhya. Can we compare options with and without cove lighting?",
+    intro: "Want cove lighting without making a low room feel smaller? We can compare a narrow border with a full suspended ceiling. Share the current height, fan positions and a photo of the beams.",
     types: [
       {
-        name: "Peripheral Cove Gypsum Ceilings",
-        description: "The classic modern residential choice, running an illuminated stepped cove around the room perimeter to reflect soft, glare-free indirect light across the central ceiling while preserving maximum room height."
+        name: "Perimeter cove",
+        description: "Reserve the centre of the room and run indirect lighting along selected edges."
       },
       {
-        name: "Geometric & Island Ceilings",
-        description: "Eye-catching floating ceiling islands positioned over dining tables, master beds, or formal seating arrangements with integrated spotlight groupings and magnetic track lights."
+        name: "Flat gypsum ceiling",
+        description: "Create a continuous painted finish with planned openings for recessed lights."
       },
       {
-        name: "PVC & Moisture-Proof Ceilings",
-        description: "Interlocking hollow-core PVC panel ceilings specifically designed for bathrooms, kitchens, and outdoor covered balconies where humidity or rooftop seepage would damage gypsum."
+        name: "PVC ceiling panels",
+        description: "Compare available profiles and check the exact product’s suitability for the room."
       },
       {
-        name: "Grid Ceilings for Commercial Spaces",
-        description: "Modular 2x2 mineral fiber or metal acoustic grid ceilings with drop-in LED panel fixtures for commercial offices, clinics, and educational classrooms."
+        name: "Suspended grid",
+        description: "Consider removable tiles in offices and shops where teams need access above the ceiling."
       }
     ],
     materials: [
       {
-        name: "Gypsum Plasterboards & Jointing",
-        description: "12.5mm genuine Saint-Gobain Gyproc or equivalent tapered-edge plasterboards, finished with specialized jointing compound and fiberglass self-adhesive scrim tape to prevent cracks."
+        name: "Gypsum board",
+        description: "Specify the board, joint treatment and final paint together."
       },
       {
-        name: "Galvanized Iron (GI) Framing",
-        description: "Heavy-gauge rust-resistant galvanized steel perimeter channels, intermediate channels, ceiling sections, and adjustable connecting clips anchored securely with rawl plugs."
+        name: "Frame and grid",
+        description: "Match the suspension and supports to the selected system and site."
       },
       {
-        name: "Integrated Lighting Fixtures",
-        description: "Die-cast aluminum recessed COB spotlights, magnetic architectural track lights, and high-CRI flexible LED strip lights (24V) with reliable low-voltage power drivers."
+        name: "Lighting",
+        description: "Agree fixture depth, colour and controls with the electrician before closing the ceiling."
       }
     ],
     applications: [
-      "Living and dining rooms requiring ambient cove lighting and ceiling fan balancing.",
-      "Master and guest bedrooms requiring soft, indirect lighting that avoids harsh overhead glare.",
-      "Kitchens and bathrooms needing moisture-resistant, wipe-clean PVC ceiling panels.",
-      "Commercial office cabins, retail showrooms, and clinics requiring acoustic dampening."
+      "Living and dining rooms",
+      "Bedrooms and corridors",
+      "Offices, shops and reception areas"
     ],
     prosCons: {
       pros: [
-        "Superior thermal insulation: lowers room temperature by 3°C to 5°C, reducing AC electricity bills.",
-        "Completely conceals electrical conduits, AC copper piping, speaker cables, and ceiling fan hooks.",
-        "Allows sophisticated layered lighting schemes (ambient cove + task spotlights + decorative chandeliers).",
-        "Improves sound absorption and reduces echo in large tiled rooms."
+        "A border can frame the seating area.",
+        "Ceiling layouts can coordinate lighting across an open room.",
+        "Removable sections can preserve service access."
       ],
       cons: [
-        "Reduces clear ceiling height by approximately 5 to 7 inches; not recommended for rooms with less than 9 feet clear original height.",
-        "Gypsum board ceilings are vulnerable to direct water leakage from un-waterproofed terrace slabs above."
+        "A suspended finish reduces clear room height.",
+        "Complex steps and curves add finishing work."
       ]
     },
     selectionFactors: [
-      "Existing Slab Clear Height: Maintain at least 8.5 feet of finished floor-to-ceiling clearance after installation.",
-      "Terrace Waterproofing Status: Never install gypsum ceilings beneath an open rooftop slab unless the terrace has been thoroughly waterproofed.",
-      "Fan Rod Length: Ensure ceiling fan downrods are calculated to position fan blades at least 8 to 10 inches below the false ceiling level.",
-      "Lighting Driver Access: Place LED drivers near spotlight openings so they can be easily replaced without cutting into the ceiling."
+      "Check the lowest visible beam.",
+      "Mark fixtures, curtain tracks and air-conditioning routes.",
+      "List service points that need access.",
+      "Decide whether the estimate includes lights and paint."
     ],
-    siteAssessment: "We use precision water-level tubes or laser levels to mark consistent datum lines across all four walls, accounting for uneven concrete slab pours. We also inspect the ceiling slab for dampness, active rebar rust, or structural cracks before drilling anchors.",
+    siteAssessment: "We measure finished floor to ceiling and record beams, fans and existing conduits. Ask the relevant professionals to check support for fixtures, electrical work and any leaks before finishing.",
     process: [
-      { step: "1. Laser Leveling & Datum Marking", detail: "Marking finished ceiling drop heights and checking clearances for door frames and wardrobes." },
-      { step: "2. GI Metal Framework Installation", detail: "Fixing perimeter channels to walls and hanging ceiling sections on heavy-duty suspenders spaced every 2 to 3 feet." },
-      { step: "3. Electrical Conduit & Fan Rod Routing", detail: "Wiring for all spotlight points, cove light strips, and securing structural fan anchor rods directly to the concrete slab." },
-      { step: "4. Gypsum Board Fastening", detail: "Screw-fixing 12.5mm boards to the metal grid using anti-corrosive drywall screws with staggered seams." },
-      { step: "5. Joint Taping, Sanding & Priming", detail: "Applying 3 coats of jointing compound over fiberglass tape, sanding to dead-flat smoothness, and applying ceiling primer." }
+      { step: "1. Choose a profile", detail: "Compare a flat plane with a border or stepped cove." },
+      { step: "2. Mark services", detail: "Coordinate light points, vents, fans and access hatches." },
+      { step: "3. Prepare supports", detail: "Review the selected frame layout with the installation team." },
+      { step: "4. Fit the surface", detail: "Install boards, panels or tiles and finish the edges." },
+      { step: "5. Review lighting", detail: "Check operation and access with the electrician." }
     ],
     costFactors: [
-      "Total ceiling square footage and vertical drop perimeter running feet (for coves and steps).",
-      "Ceiling material system (Standard Gypsum board vs. moisture-resistant MR board vs. interlocking PVC panels).",
-      "Design complexity (simple flat ceiling vs. multi-level stepped cove with curved architectural details).",
-      "Electrical scope (number of cutouts, LED strip running length, and light fixture supply)."
+      "Ceiling area and length of drops or coves.",
+      "Board, frame, tile or panel system.",
+      "Cut-outs, inspection hatches and curves.",
+      "Light fittings, wiring and paint if specified."
     ],
     commonMistakes: [
-      "Using lightweight non-standard GI framing channels that sag or flutter when ceiling fans operate at high speed.",
-      "Anchoring heavy ceiling fans or chandeliers to the gypsum board rather than directly into the parent concrete slab.",
-      "Skipping fiberglass scrim tape on board joints, which results in visible hairline cracks along seams within 6 months.",
-      "Installing standard gypsum board in unventilated bathrooms where humidity leads to board softening and mold."
+      "Setting a drop before choosing recessed lights.",
+      "Covering an access point for an AC unit.",
+      "Measuring the room before floor levels are final."
     ],
-    maintenance: "Dust ceiling surfaces periodically with a soft long-handled electrostatic duster. In case of localized soot around AC vents or fan blades, wipe gently with a slightly damp cloth. Never hose or saturate gypsum ceilings with water.",
+    maintenance: "Check any new stain or crack with the appropriate trade before repainting. Keep access panels reachable and retain the light model numbers.",
     faqs: [
       {
-        question: "How much ceiling height will I lose by installing a false ceiling in Ayodhya?",
-        answer: "A standard single-level perimeter cove ceiling requires a drop of only 5 to 6 inches, leaving comfortable headroom in rooms with standard 9.5 to 10-foot ceilings. For low-height rooms, we can design slim peripheral borders of just 4 inches."
+        question: "How much room height will I lose?",
+        answer: "The lowest beam, fixture depth, duct routes and framing determine the drop. Ask to see the proposed finished height marked on a wall."
       },
       {
-        question: "Can heavy ceiling fans be safely mounted on a false ceiling?",
-        answer: "Yes, because ceiling fans are never suspended from the false ceiling board itself. We extend heavy-gauge MS anchor rods directly up into the parent concrete ceiling slab using expansion anchor bolts, ensuring 100% vibration-free safety."
+        question: "Can I add lighting to just the edges?",
+        answer: "Yes. A perimeter cove can leave the middle clear. Confirm where the strip starts, where it ends and how its driver can be reached."
       },
       {
-        question: "What is the difference between Gypsum and POP (Plaster of Paris) ceilings?",
-        answer: "POP involves mixing dry powder with water on-site and manually applying it over chicken mesh, which is messy, slow, prone to cracking, and dependent on manual skill. Gypsum plasterboards are factory-manufactured boards that are perfectly flat, lightweight, crack-resistant, and installed cleanly in a fraction of the time."
+        question: "Which ceiling suits a shop?",
+        answer: "Consider a grid where services change frequently. A continuous gypsum finish may suit a showroom with a fixed display layout."
       },
       {
-        question: "Are PVC ceilings better than Gypsum for kitchens and bathrooms?",
-        answer: "Yes. In kitchens and bathrooms where steam, oil, and moisture are present, PVC panel ceilings are completely waterproof, will not rot or peel, and can be wiped clean with a soapy cloth."
+        question: "Are lights included in a ceiling quote?",
+        answer: "Check the scope for cut-outs, wiring, drivers, actual fittings and installation. They can appear as separate items."
       }
     ],
     relatedSlugs: [
@@ -589,107 +564,104 @@ export const residentialServices = [
     slug: "flooring-ayodhya",
     category: "residential",
     title: "Flooring Solutions",
-    shortDesc: "Premium SPC stone-plastic composite flooring, luxury vinyl planks, and laminate wooden flooring installations.",
-    h1: "Flooring Installation and Supply in Ayodhya",
-    metaTitle: "Flooring Installation in Ayodhya | SPC, Vinyl & Wooden Laminate Flooring",
-    metaDescription: "Professional SPC flooring, luxury vinyl tiles, and wooden laminate flooring in Ayodhya. 100% waterproof click-lock planks, scratch-resistant finishes & quick installation.",
-    heroBadge: "Engineered Flooring • Ayodhya",
+    shortDesc: "SPC, vinyl, laminate and carpet tiles with matching edges and skirting.",
+    h1: "Flooring installation in Ayodhya",
+    metaTitle: "Flooring Installation in Ayodhya | SPC, Vinyl & Laminate",
+    metaDescription: "Compare SPC, vinyl, laminate and office carpet tiles in Ayodhya. Check existing floor levels, trims and fitting costs before requesting a room-wise quote.",
+    heroBadge: "Home interiors",
     heroImage: "/images/services/flooring.webp",
-    whatsappPrompt: "Hello, I found your website and would like to enquire about SPC, vinyl, or wooden flooring installation in Ayodhya. Please provide details on product options, subfloor requirements, and estimates.",
-    intro: "Flooring defines the sensory foundation of any interior—influencing warmth underfoot, sound reflection, and everyday cleaning effort. While traditional marble and ceramic tiles require messy cement breaking, long curing times, and easily stained grout lines, modern engineered flooring systems provide rapid, high-durability alternatives. In Ayodhya, we specialize in high-density SPC (Stone Plastic Composite) click-lock flooring, luxury vinyl planks (LVP), and commercial-grade laminate wooden flooring that can frequently be installed directly over your existing sound tiles in a single weekend.",
+    whatsappPrompt: "Hello, I need flooring in Ayodhya. Can you check whether the existing floor can stay and quote for fitting?",
+    intro: "Keeping your old tiles could save removal work, but it can also change the gap under each door. Tell us which rooms need a new floor and send a photo of the thresholds.",
     types: [
       {
-        name: "SPC (Stone Plastic Composite) Click-Lock Flooring",
-        description: "The most advanced resilient flooring on the market, composed of natural limestone powder and polymer resin. 100% waterproof, zero-expansion, fire-resistant, and featuring an integrated acoustic IXPE underlayment."
+        name: "SPC planks",
+        description: "Compare click-lock wood and stone patterns for living rooms and bedrooms."
       },
       {
-        name: "Laminate Wooden Flooring",
-        description: "Multi-layer flooring with a high-density fiberboard (HDF) core, realistic photographic woodgrain decor paper, and an ultra-tough AC4/AC5 aluminum oxide scratch-resistant wear layer for cozy bedrooms."
+        name: "Vinyl flooring",
+        description: "Discuss planks or tiles for an area where easy cleaning matters."
       },
       {
-        name: "Luxury Vinyl Planks (LVP / LVT)",
-        description: "Flexible, quiet, and warm vinyl flooring available in glue-down or interlocking planks, ideal for budget-conscious renovations, rental upgrades, and semi-commercial retail shops."
+        name: "Wood-look laminate",
+        description: "Choose a plank width and grain for dry rooms after reviewing moisture limits."
       },
       {
-        name: "Heavy Commercial Carpet Tiles",
-        description: "Modular acoustic carpet tiles with bitumen or PVC backing for corporate office suites, conference rooms, and institutional libraries in Ayodhya."
+        name: "Carpet tiles",
+        description: "Consider modular squares for office desks and meeting areas where local replacement is useful."
       }
     ],
     materials: [
       {
-        name: "SPC Core & Wear Layers",
-        description: "4mm to 6mm rigid limestone core, 0.3mm to 0.5mm heavy-duty transparent scratch-resistant wear layer with UV coating, and attached 1mm IXPE acoustic foam backing."
+        name: "Surface layer",
+        description: "Check the product’s stated use for residential or commercial foot traffic."
       },
       {
-        name: "Laminate HDF Specifications",
-        description: "8mm to 12mm high-density moisture-resistant core boards meeting European AC4/AC5 commercial durability ratings with waxed tongue-and-groove click joints."
+        name: "Backing",
+        description: "Confirm whether underlay is included or a separate layer is specified."
       },
       {
-        name: "Trims, Reducers & Skirting Profiles",
-        description: "Matching waterproof PVC skirting boards (65mm to 80mm height), aluminum T-profiles for room transitions, and stair nosing edges."
+        name: "Trims",
+        description: "Coordinate skirting, thresholds and joining strips with doors and adjacent rooms."
       }
     ],
     applications: [
-      "Living rooms and bedrooms in apartments seeking the warmth and luxury of hardwood floors.",
-      "Direct overlay renovations over old outdated mosaic, terrazzo, or stained ceramic tiles.",
-      "Commercial office cabins, executive boardrooms, and reception lounges.",
-      "Boutiques, dental clinics, and wellness studios desiring quiet, hygienic, non-porous floors."
+      "Apartment renovations",
+      "Occupied bedrooms and living areas",
+      "Shops and office workstations"
     ],
     prosCons: {
       pros: [
-        "SPC is 100% waterproof: will not swell, buckle, or rot even if exposed to standing water.",
-        "Zero demolition required: installs directly over level existing tile floors, saving thousands in debris disposal.",
-        "Rapid installation: a 500 sq ft apartment floor can be completed in just 1 to 2 days without dust or cement.",
-        "Warm, soft, and quiet underfoot compared to cold, hard ceramic tiles or marble."
+        "A suitable overlay may reduce demolition.",
+        "Wood patterns can run across adjoining rooms.",
+        "Individual carpet tiles can be kept as spares."
       ],
       cons: [
-        "Requires a smooth, flat subfloor; significant undulations must be corrected with self-leveling compound first.",
-        "Not designed for open exterior terraces or wet bathroom shower enclosures."
+        "Uneven floors may require levelling.",
+        "Added thickness can affect doors and thresholds."
       ]
     },
     selectionFactors: [
-      "Subfloor Evenness: Subfloor must have less than 3mm variation across 2 meters; uneven floors cause click joints to creak.",
-      "Wear Layer Thickness: For residential bedrooms, a 0.3mm wear layer is ample; for busy living rooms or offices, select 0.5mm.",
-      "Moisture Resistance: For ground-floor houses with potential slab dampness, choose 100% waterproof SPC over moisture-sensitive HDF laminate.",
-      "Door Undercut Clearance: Verify that existing room doors have at least 6mm to 8mm bottom clearance to swing freely over the new floor."
+      "Identify any past moisture issues.",
+      "Note furniture that needs moving.",
+      "Check the route between floor types.",
+      "View a large sample near a window."
     ],
-    siteAssessment: "We test subfloor moisture levels, inspect existing tile hollow spots, check floor levels using a 2-meter straight edge, and inspect door clearances to determine if door bottoms need minor planing.",
+    siteAssessment: "We check the existing surface, loose tiles, changes in level and door clearances. The selected product’s installation requirements determine whether the base needs repair, drying or removal.",
     process: [
-      { step: "1. Subfloor Inspection & Leveling", detail: "Scraping floor protrusions, filling grout depressions, and vacuuming dust thoroughly." },
-      { step: "2. Moisture Barrier / Underlayment Placement", detail: "Laying 200-micron vapor barrier film (for laminates) or setting integrated IXPE foam-backed SPC planks." },
-      { step: "3. Precision Click-Lock Planking", detail: "Staggering plank end-joints by at least 8 inches in a brick pattern with 8mm perimeter expansion gaps." },
-      { step: "4. Door Trim & Threshold Integration", detail: "Undercutting wooden door jambs for seamless transitions and fitting matching aluminum T-mouldings." },
-      { step: "5. Waterproof Skirting Installation", detail: "Fixing color-matched PVC skirting along room perimeters to cover expansion gaps and deliver a finished edge." }
+      { step: "1. Measure by room", detail: "Include recesses and door transitions." },
+      { step: "2. Review the base", detail: "Identify preparation work before ordering." },
+      { step: "3. Choose the finish", detail: "Approve colour, plank direction and trim details." },
+      { step: "4. Fit the floor", detail: "Coordinate room access and installation in stages." },
+      { step: "5. Review edges", detail: "Check doors, thresholds and skirting together." }
     ],
     costFactors: [
-      "Total square footage of the floor area (plus standard 5% to 8% wastage allowance for cuts).",
-      "Material category (Standard 8mm Laminate vs. 4mm SPC vs. 6mm Luxury SPC with IXPE acoustic backing).",
-      "Wear layer rating (0.3mm residential vs. 0.55mm heavy commercial).",
-      "Subfloor preparation needs (simple cleanup vs. leveling compound application on rough concrete)."
+      "Usable floor area and cutting allowance.",
+      "Material, backing and finish selection.",
+      "Removal, levelling and furniture movement.",
+      "Length of skirting and transition strips."
     ],
     commonMistakes: [
-      "Installing click-lock flooring over uneven tiles without leveling, leading to cracked interlocking tabs over time.",
-      "Pinching the floor tight against walls without leaving perimeter expansion gaps under the skirting, causing planks to tent.",
-      "Using standard wood laminate in areas prone to dampness or aggressive wet mopping instead of waterproof SPC.",
-      "Dragging sharp, unpadded heavy iron almirahs across new floors without protective felt pads."
+      "Ignoring doors that already scrape the floor.",
+      "Budgeting only for planks.",
+      "Mixing different production shades in a single open room."
     ],
-    maintenance: "Sweep or vacuum regularly with a soft brush attachment. Damp-mop using warm water and a neutral pH floor cleaner. Wipe accidental spills promptly. Fit adhesive felt protector pads beneath all sofa, dining chair, and table legs.",
+    maintenance: "Use a cleaner approved for the floor finish. Put suitable pads under furniture, remove grit and keep spare pieces from the same batch for future repairs.",
     faqs: [
       {
-        question: "Can SPC flooring be installed over my old ceramic tiles in Ayodhya?",
-        answer: "Yes! As long as your existing ceramic tiles are firmly bonded and reasonably flat, SPC flooring can be installed directly on top with zero demolition, zero cement mess, and zero hauling of debris."
+        question: "Can you lay SPC over ceramic tiles?",
+        answer: "Possibly. The fitter needs to check tile stability, joint depth, level and moisture against the proposed product’s requirements."
       },
       {
-        question: "Is SPC flooring truly 100% waterproof?",
-        answer: "Yes. Because SPC is composed of 70% natural limestone powder and 30% PVC polymer resin without any organic wood fibers, it cannot absorb water, swell, or delaminate even when exposed to water spills."
+        question: "How do I compare flooring rates per square foot?",
+        answer: "Request separate amounts for material, preparation, fitting, underlay and edge trims. Compare quotes using the same measured rooms and cutting allowance."
       },
       {
-        question: "How long does it take to install flooring in a 2BHK flat?",
-        answer: "A typical 600 to 800 sq ft 2BHK area can usually be fully completed in just 1 to 2 days, including all perimeter skirting and door threshold profiles."
+        question: "Which finish works in a busy office?",
+        answer: "Start with expected traffic, chair movement and cleaning needs. Ask for a commercial-use specification and discuss how damaged sections can be replaced."
       },
       {
-        question: "Will moving heavy furniture scratch an SPC floor?",
-        answer: "SPC features an ultra-tough commercial-grade polyurethane wear layer that easily resists everyday shoe scuffs, pet claws, and furniture movement. However, we always recommend applying felt pads beneath chair legs to prevent accidental gouging from trapped grit."
+        question: "Can I stay in the home during fitting?",
+        answer: "That depends on access and preparation. Tell us which rooms must stay usable and where large furniture can wait."
       }
     ],
     relatedSlugs: [

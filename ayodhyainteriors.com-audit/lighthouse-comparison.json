@@ -1,0 +1,116 @@
+{
+  "mobile": {
+    "live": {
+      "url": "https://www.ayodhyainteriors.com/",
+      "version": "13.5.0",
+      "scores": {
+        "performance": 88,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 2617.4613,
+        "largest-contentful-paint": 3115.179,
+        "cumulative-layout-shift": 0,
+        "total-blocking-time": 168,
+        "total-byte-weight": 751229
+      }
+    },
+    "local": {
+      "url": "http://127.0.0.1:3000/",
+      "version": "13.5.0",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 1360.6277115832568,
+        "largest-contentful-paint": 2485.6277115832563,
+        "cumulative-layout-shift": 0.0166687004022525,
+        "total-blocking-time": 0,
+        "total-byte-weight": 476556
+      }
+    }
+  },
+  "desktop": {
+    "live": {
+      "url": "https://www.ayodhyainteriors.com/",
+      "version": "13.5.0",
+      "scores": {
+        "performance": 95,
+        "accessibility": 96,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 1124.9961,
+        "largest-contentful-paint": 1124.9961,
+        "cumulative-layout-shift": 0.0009709627399172026,
+        "total-blocking-time": 0,
+        "total-byte-weight": 1889734
+      }
+    },
+    "local": {
+      "url": "http://127.0.0.1:3000/",
+      "version": "13.5.0",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 368.0684478477044,
+        "largest-contentful-paint": 725.3789652318029,
+        "cumulative-layout-shift": 0.04634160271510958,
+        "total-blocking-time": 0,
+        "total-byte-weight": 684868
+      }
+    }
+  },
+  "kitchen-mobile": {
+    "live": {
+      "url": "https://www.ayodhyainteriors.com/modular-kitchen-ayodhya/",
+      "version": "13.5.0",
+      "scores": {
+        "performance": 96,
+        "accessibility": 94,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 2163.0375,
+        "largest-contentful-paint": 2187.2440000000006,
+        "cumulative-layout-shift": 0,
+        "total-blocking-time": 68,
+        "total-byte-weight": 290795
+      }
+    },
+    "local": {
+      "url": "http://127.0.0.1:3000/modular-kitchen-ayodhya/",
+      "version": "13.5.0",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100,
+        "agentic-browsing": 100
+      },
+      "metrics": {
+        "first-contentful-paint": 1208.0072283737995,
+        "largest-contentful-paint": 2255.3381522491995,
+        "cumulative-layout-shift": 0.0003611370788861164,
+        "total-blocking-time": 0,
+        "total-byte-weight": 219807
+      }
+    }
+  }
+}

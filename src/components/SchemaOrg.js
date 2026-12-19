@@ -1,281 +1,67 @@
-/**
- * Schema.org JSON-LD Structured Data Builder
- * Strictly compliant with Google Rich Results guidelines.
- * Uses only verified factual data (no fabricated review counts, stars, or false certifications).
- */
+import { siteConfig as site } from "../config/site.js";
+import { categoriesData } from "../data/categories.js";
 
-import { siteConfig } from "../config/site.js";
+const root = site.siteUrl + "/";
+const organization = { "@id": root + "#organization" };
+const website = { "@id": root + "#website" };
+const areaServed = site.serviceCities.map(name => ({
+  "@type": "City", name, containedInPlace: { "@type": "State", name: "Uttar Pradesh" }
+}));
 
-/**
- * Global WebSite & Organization Schema
- */
-export function buildGlobalSchema() {
-  const schema = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "HomeAndConstructionBusiness",
-        "@id": `${siteConfig.siteUrl}/#organization`,
-        "name": siteConfig.brandName,
-        "alternateName": ["Ayodhya Interiors", "Ayodhya Interior Studio", "Ayodhya Exterior Studio"],
-        "url": siteConfig.siteUrl,
-        "telephone": siteConfig.phoneRaw,
-        "priceRange": "$$",
-        "image": `${siteConfig.siteUrl}/images/og-default.webp`,
-        "description": siteConfig.supportingLine,
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Civil Lines / Ram Path Corridor",
-          "addressLocality": siteConfig.serviceCity,
-          "addressRegion": siteConfig.serviceState,
-          "postalCode": "224123",
-          "addressCountry": siteConfig.serviceCountry
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 26.7922,
-          "longitude": 82.1998
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "09:30",
-            "closes": "19:30"
-          }
-        ],
-        "areaServed": [
-          {
-            "@type": "City",
-            "name": "Ayodhya",
-            "sameAs": "https://en.wikipedia.org/wiki/Ayodhya"
-          },
-          {
-            "@type": "City",
-            "name": "Faizabad",
-            "sameAs": "https://en.wikipedia.org/wiki/Faizabad"
-          },
-          {
-            "@type": "AdministrativeArea",
-            "name": "Ayodhya District",
-            "sameAs": "https://en.wikipedia.org/wiki/Ayodhya_district"
-          }
-        ],
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Architectural & Interior Services",
-          "itemListElement": [
-            { "@type": "OfferCatalog", "name": "Home Interior", "url": `${siteConfig.siteUrl}/services/home-interior/` },
-            { "@type": "OfferCatalog", "name": "Wall Panels & Finishes", "url": `${siteConfig.siteUrl}/services/wall-panels-finishes/` },
-            { "@type": "OfferCatalog", "name": "Gates & Fabrication", "url": `${siteConfig.siteUrl}/services/gates-fabrication/` },
-            { "@type": "OfferCatalog", "name": "Railing & Glasses", "url": `${siteConfig.siteUrl}/services/railing-glass/` },
-            { "@type": "OfferCatalog", "name": "Exterior Work", "url": `${siteConfig.siteUrl}/services/exterior-work/` },
-            { "@type": "OfferCatalog", "name": "Commercial Work", "url": `${siteConfig.siteUrl}/services/commercial-work/` }
-          ]
-        }
-      },
-      {
-        "@type": "WebSite",
-        "@id": `${siteConfig.siteUrl}/#website`,
-        "url": siteConfig.siteUrl,
-        "name": siteConfig.brandName,
-        "description": siteConfig.defaultMetaDescription,
-        "publisher": {
-          "@id": `${siteConfig.siteUrl}/#organization`
-        }
-      }
-    ]
+export function buildSchema({ currentPath, title, description, breadcrumbs, image, service, collection, guides }) {
+  const url = site.siteUrl + currentPath;
+  const business = {
+    "@type": "Organization", ...organization,
+    name: site.brandName, alternateName: site.brandShortName, url: root,
+    telephone: site.phoneRaw, areaServed, description: site.supportingLine,
+    image: site.siteUrl + site.defaultOgImage
   };
-
-  return `<script type="application/ld+json">${JSON.stringify(schema, null, 2)}</script>`;
-}
-
-/**
- * Service Page Specific Schema (Service + BreadcrumbList + FAQPage)
- */
-export function buildServiceSchema(service, breadcrumbItems = []) {
-  const graph = [];
-
-  // Service Type
-  graph.push({
-    "@type": "Service",
-    "@id": `${siteConfig.siteUrl}/${service.slug}/#service`,
-    "name": service.h1,
-    "serviceType": service.title,
-    "image": `${siteConfig.siteUrl}${service.heroImage}`,
-    "provider": {
-      "@type": "HomeAndConstructionBusiness",
-      "@id": `${siteConfig.siteUrl}/#organization`,
-      "name": siteConfig.brandName,
-      "telephone": siteConfig.phoneRaw
-    },
-    "areaServed": [
-      {
-        "@type": "City",
-        "name": "Ayodhya"
-      },
-      {
-        "@type": "City",
-        "name": "Faizabad"
-      }
-    ],
-    "description": service.metaDescription
-  });
-
-  // Breadcrumbs
-  if (breadcrumbItems && breadcrumbItems.length > 0) {
-    graph.push({
+  if (currentPath === "/") {
+    business.hasOfferCatalog = {
+      "@type": "OfferCatalog", name: "Interior and exterior services",
+      itemListElement: categoriesData.map(c => ({
+        "@type": "OfferCatalog", name: c.name, url: site.siteUrl + c.url
+      }))
+    };
+  }
+  const type = { "/contact/": "ContactPage", "/about/": "AboutPage", "/projects/": "ImageGallery" };
+  const page = {
+    "@type": collection || guides ? "CollectionPage" : type[currentPath] || "WebPage",
+    "@id": url + "#page", url, name: title, description, inLanguage: "en-IN",
+    isPartOf: website, publisher: organization, image: image && site.siteUrl + image
+  };
+  const graph = [business, {
+    "@type": "WebSite", ...website, url: root, name: site.brandShortName, publisher: organization
+  }, page];
+  if (breadcrumbs.length) {
+    page.breadcrumb = {
       "@type": "BreadcrumbList",
-      "itemListElement": breadcrumbItems.map((item, index) => ({
-        "@type": "ListItem",
-        "position": index + 1,
-        "name": item.name,
-        "item": item.url ? `${siteConfig.siteUrl}${item.url}` : undefined
+      itemListElement: breadcrumbs.map(({ name, url }, i) => ({
+        "@type": "ListItem", position: i + 1, name, item: site.siteUrl + url
       }))
-    });
+    };
   }
-
-  // FAQs
-  if (service.faqs && service.faqs.length > 0) {
-    graph.push({
-      "@type": "FAQPage",
-      "mainEntity": service.faqs.map(faq => ({
-        "@type": "Question",
-        "name": faq.question,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": faq.answer
-        }
-      }))
-    });
+  if (service) {
+    page.mainEntity = {
+      "@type": "Service", "@id": url + "#service", url, name: service.h1,
+      serviceType: service.title, description, image: page.image, provider: organization, areaServed
+    };
   }
-
-  const schema = {
-    "@context": "https://schema.org",
-    "@graph": graph
-  };
-
-  return `<script type="application/ld+json">${JSON.stringify(schema, null, 2)}</script>`;
-}
-
-/**
- * Category Page Specific Schema (CollectionPage + ItemList + BreadcrumbList + FAQPage)
- */
-export function buildCategorySchema(category, services = [], breadcrumbItems = []) {
-  const graph = [];
-
-  // CollectionPage
-  graph.push({
-    "@type": "CollectionPage",
-    "@id": `${siteConfig.siteUrl}${category.url}#collection`,
-    "name": `${category.name} in Ayodhya | ${siteConfig.brandName}`,
-    "url": `${siteConfig.siteUrl}${category.url}`,
-    "image": `${siteConfig.siteUrl}${category.heroImage}`,
-    "description": category.metaDescription,
-    "provider": {
-      "@type": "HomeAndConstructionBusiness",
-      "@id": `${siteConfig.siteUrl}/#organization`,
-      "name": siteConfig.brandName,
-      "telephone": siteConfig.phoneRaw
-    },
-    "areaServed": [
-      {
-        "@type": "City",
-        "name": "Ayodhya"
-      },
-      {
-        "@type": "City",
-        "name": "Faizabad"
-      }
-    ]
-  });
-
-  // ItemList of services
-  if (services && services.length > 0) {
-    graph.push({
+  if (collection) {
+    page.mainEntity = {
       "@type": "ItemList",
-      "name": `${category.name} Services in Ayodhya`,
-      "itemListElement": services.map((s, index) => ({
-        "@type": "ListItem",
-        "position": index + 1,
-        "name": s.title,
-        "url": `${siteConfig.siteUrl}/${s.slug}/`
+      itemListElement: collection.map((item, i) => ({
+        "@type": "ListItem", position: i + 1, name: item.title || item.name,
+        url: site.siteUrl + (item.url || "/" + item.slug + "/")
       }))
-    });
+    };
   }
-
-  // Breadcrumbs
-  if (breadcrumbItems && breadcrumbItems.length > 0) {
-    graph.push({
-      "@type": "BreadcrumbList",
-      "itemListElement": breadcrumbItems.map((item, index) => ({
-        "@type": "ListItem",
-        "position": index + 1,
-        "name": item.name,
-        "item": item.url ? `${siteConfig.siteUrl}${item.url}` : undefined
-      }))
-    });
+  if (guides) {
+    page.hasPart = guides.map(g => ({
+      "@type": "Article", headline: g.title, description: g.excerpt, url: url + "#" + g.slug,
+      image: site.siteUrl + g.image, author: organization, publisher: organization
+    }));
   }
-
-  // FAQs
-  if (category.faqs && category.faqs.length > 0) {
-    graph.push({
-      "@type": "FAQPage",
-      "mainEntity": category.faqs.map(faq => ({
-        "@type": "Question",
-        "name": faq.question,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": faq.answer
-        }
-      }))
-    });
-  }
-
-  const schema = {
-    "@context": "https://schema.org",
-    "@graph": graph
-  };
-
-  return `<script type="application/ld+json">${JSON.stringify(schema, null, 2)}</script>`;
+  const json = JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
+  return `<script type="application/ld+json">${json.replaceAll("<", "\\u003c")}</script>`;
 }
-
-/**
- * Guides Page Specific Schema (CollectionPage + Articles)
- */
-export function buildGuidesSchema(guides = []) {
-  const schema = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "CollectionPage",
-        "@id": `${siteConfig.siteUrl}/guides/#collection`,
-        "name": `Educational & Material Selection Guides | ${siteConfig.brandName}`,
-        "url": `${siteConfig.siteUrl}/guides/`,
-        "description": "Practical engineering advice for interior design, kitchens, panels, gates, and railings in Ayodhya.",
-        "hasPart": guides.map(g => ({
-          "@type": "Article",
-          "headline": g.title,
-          "description": g.excerpt,
-          "url": `${siteConfig.siteUrl}/guides/#${g.slug}`,
-          "author": {
-            "@type": "Organization",
-            "name": siteConfig.brandName
-          },
-          "publisher": {
-            "@type": "Organization",
-            "name": siteConfig.brandName,
-            "logo": {
-              "@type": "ImageObject",
-              "url": `${siteConfig.siteUrl}/favicon.svg`
-            }
-          }
-        }))
-      }
-    ]
-  };
-
-  return `<script type="application/ld+json">${JSON.stringify(schema, null, 2)}</script>`;
-}
-
-

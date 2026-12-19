@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.js",
+    "test": "node build.js && node scripts/check-site.js",
     "serve": "node serve.js",
     "dev": "node serve.js --watch",
     "start": "node serve.js"

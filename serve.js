@@ -24,6 +24,9 @@ const MIME_TYPES = {
   ".jpg": "image/jpeg",
   ".jpeg": "image/jpeg",
   ".webp": "image/webp",
+  ".avif": "image/avif",
+  ".woff2": "font/woff2",
+  ".txt": "text/plain; charset=UTF-8",
   ".ico": "image/x-icon",
   ".webmanifest": "application/manifest+json"
 };
@@ -41,11 +44,20 @@ if (!fs.existsSync(distDir) || !fs.existsSync(path.join(distDir, "index.html")))
 
 function startServer(port = 3000) {
   const server = http.createServer((req, res) => {
-    const parsedUrl = new URL(req.url, `http://${req.headers.host}`);
-    let pathname = decodeURIComponent(parsedUrl.pathname);
+    let pathname;
+    try {
+      pathname = decodeURIComponent(new URL(req.url, "http://127.0.0.1").pathname);
+    } catch {
+      res.writeHead(400).end();
+      return;
+    }
 
     // Map clean directory URLs to index.html
     let filePath = path.join(distDir, pathname);
+    if (pathname.includes("\0") || (filePath !== distDir && !filePath.startsWith(distDir + path.sep))) {
+      res.writeHead(400).end();
+      return;
+    }
 
     if (fs.existsSync(filePath) && fs.statSync(filePath).isDirectory()) {
       filePath = path.join(filePath, "index.html");
@@ -89,10 +101,10 @@ function startServer(port = 3000) {
     }
   });
 
-  server.listen(port, () => {
+  server.listen(port, "127.0.0.1", () => {
     console.log(`\n======================================================`);
     console.log(`🚀 AYODHYA INTERIORS & EXTERIOR STUDIO LOCAL DEV SERVER`);
-    console.log(`🔗 Local URL: http://localhost:${port}`);
+    console.log(`🔗 Local URL: http://127.0.0.1:${port}`);
     console.log(`📁 Serving directory: ${distDir}`);
     console.log(`======================================================\n`);
   });

@@ -1,0 +1,83 @@
+{
+  "url": "https://www.ayodhyainteriors.com/",
+  "status_code": 200,
+  "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  \n  <!-- Primary SEO Metadata -->\n  <title>Ayodhya Interiors & Exterior Studio | Premium Interior, Exterior, Gates & Railings in Ayodhya</title>\n  <meta name=\"description\" content=\"Professional interior de",
+  "raw_content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  \n  <!-- Primary SEO Metadata -->\n  <title>Ayodhya Interiors & Exterior Studio | Premium Interior, Exterior, Gates & Railings in Ayodhya</title>\n  <meta name=\"description\" content=\"Professional interior de",
+  "is_spa": false,
+  "extracted_text": "Complete Interior, Exterior & Architectural Solutions in Ayodhya\nFrom modular kitchens and decorative wall panels to custom gates, glass railings, and commercial interiors, explore tailored solutions for your home or business in Ayodhya.\nExplore Our Service Categories\nWhether upgrading a single kitchen, installing decorative damp-proof wall panels, or completing a turnkey commercial building, expl",
+  "publication_date": "2026-01-01",
+  "accessibility_tree": null,
+  "accessibility_error": null,
+  "accessibility_partial": false,
+  "headers": {
+    "Access-Control-Allow-Origin": "*",
+    "Age": "179488",
+    "Cache-Control": "public, max-age=0, must-revalidate",
+    "Content-Disposition": "inline",
+    "Content-Encoding": "gzip",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Fri, 18 Dec 2026 15:31:32 GMT",
+    "Etag": "W/\"64e9c2b7ccca74effe726733db940135\"",
+    "Last-Modified": "Wed, 16 Dec 2026 13:40:03 GMT",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Server": "Vercel",
+    "Strict-Transport-Security": "max-age=63072000",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-Vercel-Cache": "HIT",
+    "X-Vercel-Id": "bom1::xrvs4-1797607892612-4463b6a9350a",
+    "Transfer-Encoding": "chunked"
+  },
+  "redirect_chain": [],
+  "console_errors": [],
+  "render_diagnostics": [],
+  "render_engine": null,
+  "render_ms": null,
+  "mode_used": "raw",
+  "error": null,
+  "structured_data": {
+    "block_count": 1,
+    "processed_count": 1,
+    "total_bytes": 3617,
+    "truncated": false,
+    "blocks": [
+      {
+        "index": 1,
+        "size_bytes": 3617,
+        "valid": true,
+        "types": [
+          "AdministrativeArea",
+          "City",
+          "GeoCoordinates",
+          "HomeAndConstructionBusiness",
+          "OfferCatalog",
+          "OpeningHoursSpecification",
+          "PostalAddress",
+          "WebSite"
+        ],
+        "types_truncated": false
+      }
+    ]
+  },
+  "truncation": {
+    "limit": 400,
+    "fields": {
+      "content": {
+        "original_chars": 124784,
+        "returned_chars": 400,
+        "truncated": true
+      },
+      "raw_content": {
+        "original_chars": 124784,
+        "returned_chars": 400,
+        "truncated": true
+      },
+      "extracted_text": {
+        "original_chars": 11686,
+        "returned_chars": 400,
+        "truncated": true
+      }
+    }
+  },
+  "output_written": false
+}

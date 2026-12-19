@@ -1,0 +1,188 @@
+{
+  "summary": {
+    "health_score": 72,
+    "business_type": "Local interior and exterior design and installation studio serving Ayodhya and Faizabad",
+    "top_findings": [
+      "41 working pages all pointed to the redirecting non-www domain.",
+      "The business phone also appears under two other brands. The published location was unverified.",
+      "The enquiry form could lose the selected service or open a blocked popup.",
+      "The homepage hero was discovered late. Mobile lab LCP was 3.1 seconds.",
+      "Design concepts and unsupported promises were standing in for job evidence."
+    ],
+    "quick_wins": [
+      "Use the tested www configuration.",
+      "Confirm the greeting and WhatsApp profile on +91 95806 59559.",
+      "Verify the correct Google Business Profile.",
+      "Ask for permission to document one interior and one exterior job.",
+      "Count received enquiries, visits and wins separately from clicks."
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "weight": 22,
+      "score": 76,
+      "what_works": [
+        "All 41 URLs returned 200 and rendered as static HTML."
+      ],
+      "findings": [
+        {
+          "title": "Conflicting domain signals",
+          "severity": "High",
+          "description": "All canonical URLs, sitemap entries and social URLs pointed to a redirect.",
+          "recommendation": "Use one HTTPS www URL and keep the permanent redirect."
+        }
+      ]
+    },
+    {
+      "name": "Content quality",
+      "weight": 23,
+      "score": 65,
+      "what_works": [
+        "A dedicated page exists for each of the 28 services."
+      ],
+      "findings": [
+        {
+          "title": "Missing evidence",
+          "severity": "High",
+          "description": "Some service guarantees and project implications were unsupported.",
+          "recommendation": "Keep claims factual and add real, permission-cleared work."
+        }
+      ]
+    },
+    {
+      "name": "On-page SEO",
+      "weight": 20,
+      "score": 75,
+      "what_works": [
+        "Unique headings, titles and descriptions were present throughout."
+      ],
+      "findings": [
+        {
+          "title": "Length and relevance",
+          "severity": "Medium",
+          "description": "39 titles exceeded 60 characters. Some introductions buried the customer decision.",
+          "recommendation": "Front-load the service and local need. Track click-through by query after release."
+        }
+      ]
+    },
+    {
+      "name": "Structured data",
+      "weight": 10,
+      "score": 60,
+      "what_works": [
+        "36 valid JSON-LD blocks and 28 service entities were present."
+      ],
+      "findings": [
+        {
+          "title": "Unsupported location",
+          "severity": "High",
+          "description": "No reliable public office address or hours were available. Provider URLs conflicted.",
+          "recommendation": "Use Organization, service areas and linked Service entries."
+        }
+      ]
+    },
+    {
+      "name": "Performance",
+      "weight": 10,
+      "score": 88,
+      "what_works": [
+        "Live mobile CLS was zero in the Lighthouse run."
+      ],
+      "findings": [
+        {
+          "title": "Delayed hero",
+          "severity": "Medium",
+          "description": "Mobile LCP was 3.1 seconds in the live lab run.",
+          "recommendation": "Preload the matching image, host fonts locally and measure after release."
+        }
+      ]
+    },
+    {
+      "name": "AI search readiness",
+      "weight": 10,
+      "score": 80,
+      "what_works": [
+        "The home and kitchen pages passed three measured Lighthouse Agentic Browsing checks."
+      ],
+      "findings": [
+        {
+          "title": "Discovery accuracy",
+          "severity": "Medium",
+          "description": "The old crawler summary used 35 redirecting URLs and unconfirmed details.",
+          "recommendation": "Generate the summary from actual routes, then improve the local evidence."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "weight": 5,
+      "score": 60,
+      "what_works": [
+        "Existing WebP assets had dimensions and alt attributes."
+      ],
+      "findings": [
+        {
+          "title": "Image relevance and transfer",
+          "severity": "Medium",
+          "description": "42 files contained just 17 distinct images. Some depicted different services.",
+          "recommendation": "Use appropriately sized concept images, omit irrelevant images and prioritise genuine local photography."
+        }
+      ]
+    }
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Review business details",
+        "timeframe": "Before approval",
+        "items": [
+          "Confirm the brand and the team answering calls and chats.",
+          "Review all service scopes and trading areas.",
+          "Keep the public version unchanged until approved."
+        ]
+      },
+      {
+        "name": "Publish and validate",
+        "timeframe": "After approval",
+        "items": [
+          "Check the HTTPS www URLs and clear any old cached files.",
+          "Submit the www sitemap to Search Console and inspect key URLs.",
+          "Verify the Business Profile and direct contact paths."
+        ]
+      },
+      {
+        "name": "Build local proof",
+        "timeframe": "First month",
+        "items": [
+          "Document one interior and one exterior project.",
+          "Invite honest reviews after every handover.",
+          "Verify citations and supplier links."
+        ]
+      },
+      {
+        "name": "Measure and iterate",
+        "timeframe": "Every 28 days",
+        "items": [
+          "Compare each service page against the prior 28 days.",
+          "Separate organic visibility, Maps visibility, enquiries, site visits and won work.",
+          "Update pages based on lost enquiries and actual search terms."
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "live_crawl": "live-crawl.json",
+    "local_pages": "local-pages.json",
+    "performance": "lighthouse-comparison.json",
+    "tests": "local-ui-tests.json"
+  },
+  "limits": [
+    "No authenticated Search Console, GA4, CrUX or Business Profile data.",
+    "No verified pack positions or comprehensive link counts.",
+    "No production deployment or real enquiries sent."
+  ],
+  "scope": "Pre-change live diagnostic for 18 December 2026. Local revisions are separate."
+}

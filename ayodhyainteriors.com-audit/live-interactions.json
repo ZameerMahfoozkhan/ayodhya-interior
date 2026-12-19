@@ -1,0 +1,129 @@
+{
+  "checked": "2026-12-18T15:30:17.874160+00:00",
+  "target": "https://www.ayodhyainteriors.com/",
+  "viewports": {
+    "320": {
+      "docWidth": 320,
+      "bodyWidth": 343,
+      "h1Width": 288,
+      "hasMobile": true
+    },
+    "375": {
+      "docWidth": 375,
+      "bodyWidth": 375,
+      "h1Width": 343,
+      "hasMobile": true
+    },
+    "390": {
+      "docWidth": 390,
+      "bodyWidth": 390,
+      "h1Width": 358,
+      "hasMobile": true
+    },
+    "768": {
+      "docWidth": 768,
+      "bodyWidth": 768,
+      "h1Width": 736,
+      "hasMobile": true
+    },
+    "1024": {
+      "docWidth": 1024,
+      "bodyWidth": 1024,
+      "h1Width": 976,
+      "hasMobile": true
+    },
+    "1366": {
+      "docWidth": 1366,
+      "bodyWidth": 1366,
+      "h1Width": 715,
+      "hasMobile": false
+    }
+  },
+  "home": {
+    "mainWords": 2275,
+    "canonical": "https://ayodhyainteriors.com/",
+    "formMethod": "get",
+    "formAction": "https://www.ayodhyainteriors.com/",
+    "formValidationBypassed": true,
+    "firstHeading": "Complete Interior, Exterior & Architectural Solutions in Ayodhya",
+    "ctaLabels": [
+      {
+        "text": "Call",
+        "label": "Call Studio at +91 95806 59559"
+      },
+      {
+        "text": "WhatsApp",
+        "label": "Chat on WhatsApp"
+      },
+      {
+        "text": "Get Estimate",
+        "label": "Get Project Estimate"
+      }
+    ]
+  },
+  "initialTabSequence": [
+    {
+      "id": "",
+      "tag": "A",
+      "href": "/",
+      "insideMenu": false,
+      "inViewport": true
+    },
+    {
+      "id": "mobileMenuBtn",
+      "tag": "BUTTON",
+      "href": null,
+      "insideMenu": false,
+      "inViewport": true
+    },
+    {
+      "id": "",
+      "tag": "A",
+      "href": "/contact/",
+      "insideMenu": false,
+      "inViewport": true
+    },
+    {
+      "id": "",
+      "tag": "A",
+      "href": "/services/",
+      "insideMenu": false,
+      "inViewport": true
+    },
+    {
+      "id": "",
+      "tag": "A",
+      "href": "https://wa.me/919580659559",
+      "insideMenu": false,
+      "inViewport": true
+    },
+    {
+      "id": "",
+      "tag": "DIV",
+      "href": null,
+      "insideMenu": false,
+      "inViewport": true
+    }
+  ],
+  "onMenuOpen": {
+    "id": "mobileMenuBtn",
+    "tag": "BUTTON",
+    "href": null,
+    "insideMenu": false,
+    "inViewport": true
+  },
+  "onReverseTabFromOpen": {
+    "id": "",
+    "tag": "A",
+    "href": "/",
+    "insideMenu": false,
+    "inViewport": true
+  },
+  "afterEscape": {
+    "id": "",
+    "tag": "A",
+    "href": "/",
+    "insideMenu": false,
+    "inViewport": true
+  }
+}

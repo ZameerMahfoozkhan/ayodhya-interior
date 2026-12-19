@@ -1,0 +1,317 @@
+{
+  "checked": "2026-12-18T15:28:49.537402+00:00",
+  "requests": {
+    "http://ayodhyainteriors.com/": {
+      "status": 308,
+      "location": "https://ayodhyainteriors.com/"
+    },
+    "http://www.ayodhyainteriors.com/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/"
+    },
+    "https://www.ayodhyainteriors.com/": {
+      "status": 200,
+      "location": null
+    },
+    "https://ayodhyainteriors.com/robots.txt": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/robots.txt"
+    },
+    "https://ayodhyainteriors.com/sitemap.xml": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/sitemap.xml"
+    },
+    "https://www.ayodhyainteriors.com/modular-kitchen-ayodhya": {
+      "status": 308,
+      "location": "/modular-kitchen-ayodhya/"
+    },
+    "https://www.ayodhyainteriors.com/services/home-interior": {
+      "status": 308,
+      "location": "/services/home-interior/"
+    },
+    "https://ayodhyainteriors.com/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/"
+    },
+    "https://ayodhyainteriors.com/services/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/services/"
+    },
+    "https://ayodhyainteriors.com/services/home-interior/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/services/home-interior/"
+    },
+    "https://ayodhyainteriors.com/services/wall-panels-finishes/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/services/wall-panels-finishes/"
+    },
+    "https://ayodhyainteriors.com/services/gates-fabrication/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/services/gates-fabrication/"
+    },
+    "https://ayodhyainteriors.com/services/railing-glass/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/services/railing-glass/"
+    },
+    "https://ayodhyainteriors.com/services/exterior-work/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/services/exterior-work/"
+    },
+    "https://ayodhyainteriors.com/services/commercial-work/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/services/commercial-work/"
+    },
+    "https://ayodhyainteriors.com/about/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/about/"
+    },
+    "https://ayodhyainteriors.com/contact/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/contact/"
+    },
+    "https://ayodhyainteriors.com/projects/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/projects/"
+    },
+    "https://ayodhyainteriors.com/guides/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/guides/"
+    },
+    "https://ayodhyainteriors.com/privacy-policy/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/privacy-policy/"
+    },
+    "https://ayodhyainteriors.com/home-interiors-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/home-interiors-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/modular-kitchen-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/modular-kitchen-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/custom-furniture-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/custom-furniture-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/tv-unit-design-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/tv-unit-design-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/false-ceiling-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/false-ceiling-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/flooring-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/flooring-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/pvc-wall-panels-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/pvc-wall-panels-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/wpc-wall-panels-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/wpc-wall-panels-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/fluted-panels-louvers-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/fluted-panels-louvers-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/uv-marble-sheets-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/uv-marble-sheets-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/staircase-railings-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/staircase-railings-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/glass-railings-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/glass-railings-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/steel-iron-railings-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/steel-iron-railings-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/cnc-cut-railings-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/cnc-cut-railings-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/balcony-railings-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/balcony-railings-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/main-gate-installation-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/main-gate-installation-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/cnc-cut-gates-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/cnc-cut-gates-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/steel-iron-gates-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/steel-iron-gates-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/sliding-gates-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/sliding-gates-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/window-grills-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/window-grills-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/exterior-wall-cladding-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/exterior-wall-cladding-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/acp-cladding-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/acp-cladding-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/glass-partitions-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/glass-partitions-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/aluminium-doors-windows-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/aluminium-doors-windows-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/office-interior-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/office-interior-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/shop-showroom-interior-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/shop-showroom-interior-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/clinic-hospital-interior-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/clinic-hospital-interior-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/school-interior-ayodhya/": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/school-interior-ayodhya/"
+    },
+    "https://ayodhyainteriors.com/images/guides/guide-kitchen.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/guides/guide-kitchen.webp"
+    },
+    "https://ayodhyainteriors.com/images/hero/hero-architectural.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/hero/hero-architectural.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/acp-cladding.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/acp-cladding.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/aluminium-doors.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/aluminium-doors.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/balcony-railings.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/balcony-railings.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/clinic-interiors.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/clinic-interiors.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/cnc-gates.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/cnc-gates.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/cnc-railings.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/cnc-railings.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/custom-furniture.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/custom-furniture.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/exterior-cladding.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/exterior-cladding.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/false-ceilings.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/false-ceilings.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/flooring.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/flooring.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/fluted-louvers.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/fluted-louvers.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/glass-partitions.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/glass-partitions.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/glass-railings.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/glass-railings.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/home-interiors.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/home-interiors.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/main-gates.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/main-gates.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/modular-kitchen.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/modular-kitchen.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/office-interiors.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/office-interiors.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/pvc-panels.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/pvc-panels.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/school-interiors.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/school-interiors.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/showroom-interiors.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/showroom-interiors.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/sliding-gates.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/sliding-gates.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/staircase-railings.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/staircase-railings.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/steel-iron-gates.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/steel-iron-gates.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/steel-iron-railings.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/steel-iron-railings.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/tv-units.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/tv-units.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/uv-marble.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/uv-marble.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/window-grills.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/window-grills.webp"
+    },
+    "https://ayodhyainteriors.com/images/services/wpc-panels.webp": {
+      "status": 308,
+      "location": "https://www.ayodhyainteriors.com/images/services/wpc-panels.webp"
+    }
+  }
+}

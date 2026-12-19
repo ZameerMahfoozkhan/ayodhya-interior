@@ -1,0 +1,19 @@
+{
+  "pages": 42,
+  "viewports": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "overflow_or_js_errors": [],
+  "axe": {},
+  "checks": [
+    "Menu, services dropdown, Escape and focus return",
+    "All four hero slides and wraparound",
+    "Jump link, FAQs and every gallery filter",
+    "Mobile quote CTA, selected service and validation",
+    "WhatsApp draft destination and contents intercepted before any network access, no form details in dataLayer"
+  ]
+}

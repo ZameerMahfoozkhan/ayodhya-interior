@@ -1,96 +1,105 @@
-/**
- * Educational & Buying Guides Data for Ayodhya
- * Practical articles addressing homeowner and commercial buyer questions.
- */
-
+/** Buyer guides are sections of /guides/. Their slugs are stable fragment IDs. */
 export const guidesData = [
   {
     slug: "modular-kitchen-planning-guide-ayodhya",
-    title: "How to Plan a Modular Kitchen in Ayodhya: Layouts, Materials & Realistic Costs",
-    readTime: "7 min read",
-    category: "Residential Interiors",
-    excerpt: "Learn how to choose between BWP plywood vs HDHMR, select the best layout (L-shaped vs parallel) for Indian cooking, and avoid costly kitchen mistakes.",
+    title: "How to compare modular kitchen quotes",
+    readTime: "1 min read",
+    category: "Modular kitchens",
+    excerpt: "Two kitchens with the same wall length can have very different prices. Start with a drawing that shows the cabinet runs and the appliances you already own.",
     image: "/images/guides/guide-kitchen.webp",
     content: `
-      <h3>1. Understanding the Golden Triangle in Indian Kitchens</h3>
-      <p>In Indian cooking—characterized by vigorous tadkas, heavy pressure cooking, and frequent washing—the spatial relationship between your sink, refrigerator, and cooking hob dictates daily comfort. The total perimeter distance between these three work centers should ideally measure between 12 and 26 feet, with zero obstructions like tall pantry cabinets blocking movement.</p>
-      
-      <h3>2. Choosing the Right Carcass Substrate: Why BWP Plywood Matters</h3>
-      <p>Many homeowners in Ayodhya mistakenly choose cheap commercial particle board or standard MDF because of lower initial quotes, only to see cabinet bottoms swell and delaminate after a single minor plumbing leak. For under-sink areas and base cabinets, always insist on IS 710 certified Boiling Water Proof (BWP) marine-grade plywood bonded with synthetic phenolic resins. For upper overhead lofts and dry storage, moisture-resistant HDHMR boards provide smooth, warp-free shutter bases.</p>
-      
-      <h3>3. Shutter Finishes: Acrylic vs. Laminate</h3>
-      <p>Acrylic shutters (typically 2mm thick) deliver a mirror-like high-gloss finish that reflects light, making compact kitchens feel larger and brighter. However, they require careful wiping to avoid micro-scratches. Anti-scratch matte laminates (1mm thick) provide superior abrasion resistance against metal utensil bumps and are exceptionally easy to maintain in busy households.</p>
-      
-      <h3>4. Ventilation & Chimney Ducting Considerations</h3>
-      <p>Never rely on a small exhaust fan alone for rich Indian cooking. Install an auto-clean chimney with a minimum suction capacity of 1200 m³/hr and short, direct exterior ducting (avoiding more than two 90-degree pipe bends) to prevent oily soot from depositing on your ceiling and cabinet tops.</p>
+      <h3>Walk through a busy meal</h3>
+      <p>Mark the fridge, sink and hob on a rough plan. Trace where you prepare vegetables, put down a hot pan and stack washed utensils. In a parallel kitchen, check that an open fridge leaves room to pass. In an L-shaped layout, look at what happens when two drawers meet in the corner.</p>
+      <h3>Separate the cabinets from the accessories</h3>
+      <p>Ask for base cabinets, overhead units and lofts on separate lines. A rate per running foot is only comparable when you know the depth, board and shutter finish. Count drawer sets, corner fittings and pantry pull-outs separately. A useful comparison is the same layout with ordinary shelves in one quote and pull-outs in the other.</p>
+      <h3>Check the work outside the cabinets</h3>
+      <p>Who removes the old units? Who supplies the worktop, backsplash and sink? Mark the purifier, chimney duct and power points on your plan. If you plan to change the <a href="/flooring-ayodhya/">kitchen flooring</a>, agree on the finished level before ordering cabinets.</p>
     `,
     relatedServiceSlug: "modular-kitchen-ayodhya"
   },
   {
     slug: "pvc-vs-wpc-wall-panels-comparison-ayodhya",
-    title: "PVC vs. WPC Wall Panels: Which Material Solves Wall Dampness Best?",
-    readTime: "6 min read",
-    category: "Wall Panels",
-    excerpt: "A detailed engineering comparison of PVC hollow-cell panels versus high-density Wood-Plastic Composite (WPC) for damp walls, living rooms, and elevations.",
+    title: "PVC or WPC for a feature wall?",
+    readTime: "1 min read",
+    category: "Wall panels",
+    excerpt: "Start with the wall condition, then compare full strips in the room. Colour, groove depth and the number of visible joints all change the finished look.",
     image: "/images/guides/guide-panels.webp",
     content: `
-      <h3>1. The Reality of Wall Seelan (Dampness) in Ayodhya</h3>
-      <p>Ground-floor homes and older masonry structures across Ayodhya frequently suffer from rising ground dampness, seasonal efflorescence (shora), and peeling paint. Scraping and repainting only masks the issue for a few months. Wall paneling provides a permanent physical barrier between the damp brickwork and your living space.</p>
-      
-      <h3>2. Material Composition & Structural Differences</h3>
-      <p><strong>PVC Panels:</strong> Extruded hollow-cell honeycomb plastic panels (typically 8mm to 9mm thick). They are ultra-lightweight, 100% waterproof, and very economical. Best suited for interior damp wall coverage, budget renovations, and kitchen/bathroom ceilings.</p>
-      <p><strong>WPC Panels:</strong> Dense composite boards composed of 60% natural wood fibers encapsulated in 30% polymer resins. They are solid, heavy, and have the authentic acoustic feel of real hardwood when tapped. Premium WPC is available in exterior-rated facade grades.</p>
-      
-      <h3>3. Where to Use Each Material</h3>
-      <p>Use PVC panels when you need an immediate, cost-effective solution for interior damp walls in bedrooms, utility corridors, or commercial shops. Use WPC fluted louvers when creating luxury architectural focal walls in main living rooms, master bed headboards, or when cladding exterior building balconies exposed to outdoor weather.</p>
-      
-      <h3>4. The Golden Rule of Batten Framework</h3>
-      <p>Never glue panels directly onto damp, flaking paint with adhesive—the glue will fail as soon as the underlying paint blisters. Always mount panels onto treated wooden or galvanized iron (GI) framing battens, creating a ventilated air cavity that lets the brick wall breathe while keeping the room interior pristine.</p>
+      <h3>Check for seelan first</h3>
+      <p>If paint keeps lifting during the monsoon, have the cause of the damp assessed and repaired. Decorative cladding cannot fix a leak. Show the installer any repaired areas so they can check the backing before fitting.</p>
+      <h3>Compare a pair of samples</h3>
+      <p>Many PVC panels are lightweight interlocking strips. <a href="/wpc-wall-panels-ayodhya/">WPC wall panels</a> combine wood fibres and polymers and come in a range of profiles. Put two pieces together to see the seam. Stand at the room entrance and look again from the sofa. Side lighting often makes deeper grooves more prominent.</p>
+      <h3>Ask for the installed price</h3>
+      <p>Compare the same wall width and height, including edge trims, backing and cuts for sockets. For a TV wall, include a cable route and the screen support in the discussion. For any surface exposed to rain, review a separately specified <a href="/exterior-wall-cladding-ayodhya/">exterior cladding system</a>.</p>
     `,
     relatedServiceSlug: "pvc-wall-panels-ayodhya"
   },
   {
     slug: "staircase-railing-safety-glass-vs-steel-ayodhya",
-    title: "Staircase Railing Safety Guide: Toughened Glass vs. SS 304 Stainless Steel",
-    readTime: "8 min read",
-    category: "Staircase Railings",
-    excerpt: "Comparing safety, structural anchoring, child fall prevention, and maintenance for glass railings vs. stainless steel balustrades in multi-storey homes.",
+    title: "Glass or steel for a staircase railing?",
+    readTime: "1 min read",
+    category: "Railings",
+    excerpt: "Compare the view, grip and maintenance, then ask a qualified professional to review the complete system for your staircase.",
     image: "/images/guides/guide-railings.webp",
     content: `
-      <h3>1. Fall-Protection Standards: Why Height and Anchoring Come First</h3>
-      <p>By international architectural safety codes, staircase railings must stand at least 34 to 36 inches high from the tread nose, and balcony railings must measure 40 to 42 inches high. Regardless of whether you choose glass or steel, the structural anchoring into the concrete staircase stringer must resist horizontal point loads of at least 1.5 kN/m without deflection.</p>
-      
-      <h3>2. Is Glass Railing Safe for Homes with Children?</h3>
-      <p>Yes, provided certified safety glazing is used. Standard building specifications require 12mm heat-strengthened toughened glass or 13.52mm laminated safety glass. Tempered glass is up to 5 times stronger than normal glass. If broken, it crumbles into blunt, small granular cubes rather than dangerous jagged shards. Solid continuous glass panels also eliminate climbing footholds, preventing toddlers from climbing over.</p>
-      
-      <h3>3. Why Stainless Steel Grade 304 is Mandatory (Avoid SS 202)</h3>
-      <p>Stainless steel railings are exceptionally durable, but you must beware of low-grade SS 202 being substituted for SS 304. SS 202 contains minimal nickel and develops unsightly brown rust spots and surface pitting within two years. Certified SS 304 contains 18% chromium and 8% nickel, guaranteeing permanent rust immunity.</p>
-      
-      <h3>4. Fascia Side-Mounting vs. Top-Mounting</h3>
-      <p>On narrow staircases (less than 3.5 feet wide), mounting railing posts on top of the treads consumes 3 to 4 inches of walking width. Side-mounting (fascia mounting) glass spigots or steel brackets to the outer face of the staircase slab leaves the entire tread open, making moving furniture upstairs significantly easier.</p>
+      <h3>Look at the entire route</h3>
+      <p>A straight stair, a half landing and an open gallery may each need a different panel shape. Include all three when asking for an estimate. Mark where the handrail turns and how it ends. If you have a building plan, share that before arranging a site survey.</p>
+      <h3>Compare the view and upkeep</h3>
+      <p><a href="/glass-railings-ayodhya/">Glass railings</a> keep a view across a stairwell, while visible posts divide it into sections. Think about access to both faces for cleaning. For <a href="/steel-iron-railings-ayodhya/">steel and iron railings</a>, compare a brushed metal sample with a painted one and ask how a damaged finish can be repaired.</p>
+      <h3>Read the specification</h3>
+      <p>Look for separate lengths for sloping and level sections, plus the handrail, supports, glass or metal details, fitting and any repairs to existing stone. Confirm who will assess the structure, check the design against local requirements and inspect the finished work.</p>
     `,
     relatedServiceSlug: "staircase-railings-ayodhya"
   },
   {
     slug: "main-gate-selection-swing-vs-sliding-ayodhya",
-    title: "Choosing the Right Main Entrance Gate: Swing vs. Sliding Considerations",
-    readTime: "6 min read",
-    category: "Main Gates",
-    excerpt: "How to evaluate your driveway slope, parking clearance, pillar strength, and privacy requirements when designing a custom entrance gate in Ayodhya.",
+    title: "Swing or sliding for a main gate?",
+    readTime: "1 min read",
+    category: "Gates",
+    excerpt: "Draw your car in its usual parking spot and add the route a person takes from the street to the front door. That gives you two ways to test a gate layout.",
     image: "/images/guides/guide-gates.webp",
     content: `
-      <h3>1. Driveway Space: The Primary Deciding Factor</h3>
-      <p>Before selecting gate ornamentation, evaluate your physical driveway space. A 12-foot double-leaf swing gate requires at least 6 feet of completely clear inward swinging depth. If parked cars sit close behind the gate, or if the driveway slopes steeply upward into the property, inward swing gates become impractical. In these scenarios, a horizontal sliding gate is the superior engineering choice.</p>
-      
-      <h3>2. Pillar Reinforcement & Structural Mass</h3>
-      <p>A heavy structural steel or laser-cut CNC main gate weighs between 250kg and 500kg. Plain unreinforced brick pillars will crack or lean inward under this dynamic cantilever load over time. Always ensure your boundary entrance pillars incorporate an internal reinforced concrete (RCC) column core with embedded steel weld plates.</p>
-      
-      <h3>3. Swing Gate Hinges: Why Thrust Ball Bearings Matter</h3>
-      <p>Never allow your fabricator to use simple loose pin hinges on a heavy driveway gate. Insist on machined industrial hinge pivots equipped with heavy-duty internal thrust ball bearings and external grease nipples. This distributes the gate's heavy vertical downward load smoothly, allowing a 300kg gate leaf to be glided open with one finger.</p>
-      
-      <h3>4. Privacy vs. Wind Load Balance</h3>
-      <p>A 100% solid sheet metal gate in an open, windy area acts like a giant ship sail during summer dust storms, exerting massive destructive leverage on pillar hinges. If you desire high visual privacy, consider micro-perforated laser-cut jalis or angled horizontal louvers that block direct street vision while allowing wind pressure to blow through safely.</p>
+      <h3>Check the swing</h3>
+      <p>On your sketch, draw the arc of each gate leaf from the hinge side. Does it cross a parked two-wheeler, a step or a planter? A pair of shorter leaves can require less inward depth than one wide gate. Show the installer any slope between the street and the porch.</p>
+      <h3>Check the side run</h3>
+      <p>A <a href="/sliding-gates-ayodhya/">sliding gate</a> needs clear space along the boundary. Mark any meter box, side door, tree or drain. Ask the installer to check the required travel, support and servicing space for the proposed mechanism.</p>
+      <h3>Compare like for like</h3>
+      <p>Use the same opening, height and finish for both quotes. Compare the frame, movement hardware, locks, support work and removal separately. If you want a <a href="/cnc-cut-gates-ayodhya/">laser-cut jali gate</a>, include the same pattern and backing in both estimates.</p>
     `,
     relatedServiceSlug: "main-gate-installation-ayodhya"
+  },
+  {
+    slug: "exterior-cladding-quote-ayodhya",
+    title: "What belongs in a cladding estimate?",
+    readTime: "1 min read",
+    category: "Exterior work",
+    excerpt: "A panel price covers only part of a finished elevation. Use a photo of the building to show exactly where each finish starts and stops.",
+    image: "/images/services/exterior-cladding.webp",
+    content: `
+      <h3>Mark the wall and its edges</h3>
+      <p>Outline the proposed area on a front photo taken from street level. Circle the corners, window reveals and underside of the entrance canopy. Ask how the installer will measure those narrow returns and which trims are included.</p>
+      <h3>Identify the exact material</h3>
+      <p>Compare the product code, exterior use, finish, supporting frame and joint details. A timber-look panel for the entrance and <a href="/acp-cladding-ayodhya/">ACP cladding</a> behind a shop sign may need different support arrangements. Have the project professional review the complete system and applicable requirements.</p>
+      <h3>Allow for access and other trades</h3>
+      <p>Check who will provide scaffolding, remove an existing sign, repair the wall and finish the edges around <a href="/aluminium-doors-windows-ayodhya/">aluminium windows</a>. For an occupied shop in Ayodhya, mention delivery restrictions and the hours customers need access before agreeing on fitting dates.</p>
+    `,
+    relatedServiceSlug: "exterior-wall-cladding-ayodhya"
+  },
+  {
+    slug: "commercial-fit-out-planning-ayodhya",
+    title: "How to brief a commercial fit-out team",
+    readTime: "1 min read",
+    category: "Commercial interiors",
+    excerpt: "Bring a floor plan and a list of what needs to happen in each room on the busiest day of the week. That helps the team size counters, desks, storage and waiting areas.",
+    image: "/images/services/office-interiors.webp",
+    content: `
+      <h3>Follow a visitor from the entrance</h3>
+      <p>Mark where a visitor waits, asks a question and pays or collects an order. For a <a href="/shop-showroom-interior-ayodhya/">retail fit-out</a>, trace where staff move stock to the floor. For a <a href="/clinic-hospital-interior-ayodhya/">clinic reception</a>, mark where people can discuss details privately. Share plans or empty-room photos without customer or patient records.</p>
+      <h3>Count the pieces</h3>
+      <p>List desks, seats, shelves, screen sizes and lockable drawers. Separate new purchases from items you intend to reuse. For a <a href="/school-interior-ayodhya/">school interior</a>, break the list down by room and user group so the estimate can follow the installation phases.</p>
+      <h3>Plan a realistic handover</h3>
+      <p>Include building access rules, closures, specialist approvals and the opening date. Agree who handles power, data, lighting and equipment installation, then leave time for testing before staff move back in.</p>
+    `,
+    relatedServiceSlug: "office-interior-ayodhya"
   }
 ];
